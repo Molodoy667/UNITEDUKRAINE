@@ -1,6 +1,6 @@
 {
   "1.7.6": {
-    "cdn": "https://pub-713bd1fbe95b48e2bf632fed4e16a48a.r2.dev/game/1.8.9.4",
+    "cdn": "https://pub-713bd1fbe95b48e2bf632fed4e16a48a.r2.dev/game/1.8.9.3",
     "released": true,
     "StandaloneWindows": {
       "version": "1.7.5",
@@ -23,7 +23,7 @@
     }
   },
   "0.0.0": {
-    "cdn": "https://pub-713bd1fbe95b48e2bf632fed4e16a48a.r2.dev/game/1.8.9.4",
+    "cdn": "https://pub-713bd1fbe95b48e2bf632fed4e16a48a.r2.dev/game/1.8.9.3",
     "released": true,
     "StandaloneWindows": {
       "version": "1.7.2",
