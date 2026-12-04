@@ -17,7 +17,9 @@ Operator decision: email-service configuration is deferred for now. Public regis
 ## Verification boundary
 Local integration tests use a disposable real MariaDB database and the actual HTTP handlers. Email and object-storage services use test adapters: this does not confirm real email delivery or production R2 permissions. A dump/restore drill verified 31 forum tables, 176 fixture rows, post relationships and account login. Browser checks covered login, preview, draft restoration, publication and the 390px layout. No fixture users or discussions are deployed.
 
-Vercel runs `npm run deploy:build`: versioned SQL migrations run before type-checking and the Vite build. A failed migration stops the deployment; existing applied migrations are checksum-checked. Production migrations have not yet been executed by this implementation session. See `docs/FORUM_OPERATIONS.md` for configuration, backups and recovery.
+Vercel runs `npm run deploy:build`: versioned SQL migrations run before type-checking and the Vite build. A failed migration stops the deployment; existing applied migrations are checksum-checked. The code was pushed and Vercel reported deployment success, but the production schema has not been independently inspected. See `docs/FORUM_OPERATIONS.md` for configuration, backups and recovery.
+
+Production probe on 2026-10-17: `https://united-rp.com.ua/api/forum?action=bootstrap` returns HTTP 503 with `error: forum_unconfigured`. In the deployed authentication code, this error is raised before any database read when production `FORUM_IP_SECRET` is absent or shorter than 32 characters. This probe does not establish the values of other secrets or the state of the database. Browser access to the hosting panel is currently blocked by the access review; no alternate access route was used. Production configuration and owner onboarding remain pending.
 
 ## Required external configuration
 - Existing `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`.
