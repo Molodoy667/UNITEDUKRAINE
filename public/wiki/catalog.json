@@ -29,7 +29,7 @@
     {
       "id": 5,
       "name": null,
-      "image": "/wiki/skins/5.webp",
+      "image": "/wiki/skins/5.webp?v=306d29037595",
       "variant": null
     },
     {
@@ -107,7 +107,7 @@
     {
       "id": 18,
       "name": null,
-      "image": "/wiki/skins/18.webp",
+      "image": "/wiki/skins/18.webp?v=e35f949861a6",
       "variant": null
     },
     {
@@ -173,13 +173,13 @@
     {
       "id": 29,
       "name": null,
-      "image": "/wiki/skins/29.webp",
+      "image": "/wiki/skins/29.webp?v=987f7e0ecf01",
       "variant": null
     },
     {
       "id": 30,
       "name": null,
-      "image": "/wiki/skins/30.webp",
+      "image": "/wiki/skins/30.webp?v=e3c9c4532fc1",
       "variant": null
     },
     {
@@ -197,31 +197,31 @@
     {
       "id": 33,
       "name": null,
-      "image": "/wiki/skins/33.webp",
+      "image": "/wiki/skins/33.webp?v=3ed773ba8868",
       "variant": null
     },
     {
       "id": 34,
       "name": null,
-      "image": "/wiki/skins/34.webp",
+      "image": "/wiki/skins/34.webp?v=5248ce04acdb",
       "variant": null
     },
     {
       "id": 35,
       "name": null,
-      "image": "/wiki/skins/35.webp",
+      "image": "/wiki/skins/35.webp?v=783ed4ec43f4",
       "variant": null
     },
     {
       "id": 36,
       "name": null,
-      "image": "/wiki/skins/36.webp",
+      "image": "/wiki/skins/36.webp?v=9378c18b5e98",
       "variant": null
     },
     {
       "id": 37,
       "name": null,
-      "image": "/wiki/skins/37.webp",
+      "image": "/wiki/skins/37.webp?v=356a80a34241",
       "variant": null
     },
     {
@@ -299,7 +299,7 @@
     {
       "id": 50,
       "name": null,
-      "image": "/wiki/skins/50.webp",
+      "image": "/wiki/skins/50.webp?v=3e57fd346977",
       "variant": null
     },
     {
@@ -365,7 +365,7 @@
     {
       "id": 61,
       "name": null,
-      "image": "/wiki/skins/61.webp",
+      "image": "/wiki/skins/61.webp?v=9bc241ba469e",
       "variant": null
     },
     {
@@ -407,13 +407,13 @@
     {
       "id": 68,
       "name": null,
-      "image": "/wiki/skins/68.webp",
+      "image": "/wiki/skins/68.webp?v=e26f0317c607",
       "variant": null
     },
     {
       "id": 69,
       "name": null,
-      "image": "/wiki/skins/69.webp",
+      "image": "/wiki/skins/69.webp?v=6366ba02c1ba",
       "variant": null
     },
     {
@@ -425,7 +425,7 @@
     {
       "id": 71,
       "name": null,
-      "image": "/wiki/skins/71.webp",
+      "image": "/wiki/skins/71.webp?v=f21c04c40d5e",
       "variant": null
     },
     {
@@ -437,7 +437,7 @@
     {
       "id": 73,
       "name": null,
-      "image": "/wiki/skins/73.webp",
+      "image": "/wiki/skins/73.webp?v=c632b2c6836a",
       "variant": null
     },
     {
@@ -455,7 +455,7 @@
     {
       "id": 76,
       "name": null,
-      "image": "/wiki/skins/76.webp",
+      "image": "/wiki/skins/76.webp?v=38dab5e3dce7",
       "variant": null
     },
     {
@@ -491,19 +491,19 @@
     {
       "id": 82,
       "name": null,
-      "image": "/wiki/skins/82.webp",
+      "image": "/wiki/skins/82.webp?v=a9d0ec36ef95",
       "variant": null
     },
     {
       "id": 83,
       "name": null,
-      "image": "/wiki/skins/83.webp",
+      "image": "/wiki/skins/83.webp?v=144adaec4d8a",
       "variant": null
     },
     {
       "id": 84,
       "name": null,
-      "image": "/wiki/skins/84.webp",
+      "image": "/wiki/skins/84.webp?v=7b3684c2f852",
       "variant": null
     },
     {
@@ -515,19 +515,19 @@
     {
       "id": 86,
       "name": null,
-      "image": "/wiki/skins/86.webp",
+      "image": "/wiki/skins/86.webp?v=2dde4729756e",
       "variant": null
     },
     {
       "id": 87,
       "name": null,
-      "image": "/wiki/skins/87.webp",
+      "image": "/wiki/skins/87.webp?v=29b93e1ecefa",
       "variant": null
     },
     {
       "id": 88,
       "name": null,
-      "image": "/wiki/skins/88.webp",
+      "image": "/wiki/skins/88.webp?v=beafed216726",
       "variant": null
     },
     {
@@ -557,7 +557,7 @@
     {
       "id": 93,
       "name": null,
-      "image": "/wiki/skins/93.webp",
+      "image": "/wiki/skins/93.webp?v=2651d064f7d4",
       "variant": null
     },
     {
@@ -611,7 +611,7 @@
     {
       "id": 102,
       "name": null,
-      "image": "/wiki/skins/102.webp",
+      "image": "/wiki/skins/102.webp?v=36e4b7915723",
       "variant": null
     },
     {
@@ -623,7 +623,7 @@
     {
       "id": 104,
       "name": null,
-      "image": "/wiki/skins/104.webp",
+      "image": "/wiki/skins/104.webp?v=2146a42ec328",
       "variant": null
     },
     {
@@ -689,7 +689,7 @@
     {
       "id": 115,
       "name": null,
-      "image": "/wiki/skins/115.webp",
+      "image": "/wiki/skins/115.webp?v=d0aa1f7b49e2",
       "variant": null
     },
     {
@@ -779,19 +779,19 @@
     {
       "id": 130,
       "name": null,
-      "image": "/wiki/skins/130.webp",
+      "image": "/wiki/skins/130.webp?v=dd7dbde32742",
       "variant": null
     },
     {
       "id": 131,
       "name": null,
-      "image": "/wiki/skins/131.webp",
+      "image": "/wiki/skins/131.webp?v=a57ba3b58308",
       "variant": null
     },
     {
       "id": 132,
       "name": null,
-      "image": "/wiki/skins/132.webp",
+      "image": "/wiki/skins/132.webp?v=26fe06ce9aed",
       "variant": null
     },
     {
@@ -815,7 +815,7 @@
     {
       "id": 136,
       "name": null,
-      "image": "/wiki/skins/136.webp",
+      "image": "/wiki/skins/136.webp?v=6321b06bda60",
       "variant": null
     },
     {
@@ -887,7 +887,7 @@
     {
       "id": 148,
       "name": null,
-      "image": "/wiki/skins/148.webp",
+      "image": "/wiki/skins/148.webp?v=14963cd5cd3b",
       "variant": null
     },
     {
@@ -1019,7 +1019,7 @@
     {
       "id": 169,
       "name": null,
-      "image": "/wiki/skins/169.webp",
+      "image": "/wiki/skins/169.webp?v=b80abe7d209a",
       "variant": null
     },
     {
@@ -1037,7 +1037,7 @@
     {
       "id": 172,
       "name": null,
-      "image": "/wiki/skins/172.webp",
+      "image": "/wiki/skins/172.webp?v=9ac88f442203",
       "variant": null
     },
     {
@@ -1145,13 +1145,13 @@
     {
       "id": 190,
       "name": null,
-      "image": "/wiki/skins/190.webp",
+      "image": "/wiki/skins/190.webp?v=380f8238d6f0",
       "variant": null
     },
     {
       "id": 191,
       "name": null,
-      "image": "/wiki/skins/191.webp",
+      "image": "/wiki/skins/191.webp?v=f30b87985865",
       "variant": null
     },
     {
