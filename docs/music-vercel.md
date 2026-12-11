@@ -20,6 +20,11 @@ of at least 32 characters. Until enabled it cannot access the database/provider.
 Each run refreshes at most five operator-approved references, within the shared
 daily credit budget. Preview deployments do not run Vercel cron jobs.
 
+For the existing Pawn bridge, set `catalog_base=https://<production-domain>/music/catalog/`
+and `gateway_base=https://<production-domain>/music/` in `united_music.cfg` after
+schema and backend activation. Keep the trailing slashes. Never put provider keys
+or Preview protection bypass credentials in the game configuration.
+
 ## Backend environment
 
 Keep all values server-side, without `VITE_` prefixes:
