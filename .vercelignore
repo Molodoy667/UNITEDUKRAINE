@@ -5,9 +5,10 @@
 .sites-runtime/
 .wrangler/
 node_modules/
-dist/
-work/
-outputs/
+dist
+work
+outputs
 coverage/
-vendor/music-ffmpeg/
+vendor/music-ffmpeg
+*.tsbuildinfo
 *.log

@@ -51,6 +51,8 @@ GET can spend two Zap credits (metadata and stream resolution); HEAD spends none
 Treat the capability as a temporary secret. Do not publish its URL or enable the
 diagnostic in production. Expired/missing capabilities fail closed. The diagnostic
 does not establish playlist, game session, production DB, or Android compatibility.
+An explicit Preview probe build skips the site's database migration step. Ordinary
+and production builds retain that step; production rejects the diagnostic route.
 
 ## Checks
 

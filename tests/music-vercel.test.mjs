@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {createVercelMusicHandler} from '../lib/music/vercel.js';
 import {prepareMusicFfmpeg} from '../scripts/music-ffmpeg-build.mjs';
+import {isMusicProbeBuild} from '../scripts/deploy-migrations.mjs';
 
 function response(){return {headers:{},headersSent:false,destroyed:false,setHeader(k,v){this.headers[k]=v;},status(n){this.statusCode=n;return this;},json(body){this.body=body;this.headersSent=true;},end(body){this.body=body;this.headersSent=true;},destroy(){this.destroyed=true;}};}
 const request=(params,method='GET')=>({url:'/api/site?scope=music&'+params,method,headers:{}});
@@ -29,7 +30,12 @@ test('short-lived diagnostics require a strong token and expire; only one fixed 
  const bad=response();await h(request('musicProbe='+'c'.repeat(48)),bad);assert.equal(bad.statusCode,404);assert.equal(opened,0);
  const good=response();await h(request('musicProbe='+token),good);assert.equal(good.body,'MP3');assert.equal(opened,1);
  const expired=createVercelMusicHandler({env,now:()=>1600000,gatewayFactory:factory});const gone=response();await expired(request('musicProbe='+token),gone);assert.equal(gone.statusCode,404);assert.equal(opened,1);
+ const production=createVercelMusicHandler({env:{...env,VERCEL_ENV:'production'},now:()=>1000000,gatewayFactory:factory});const prod=response();await production(request('musicProbe='+token),prod);assert.equal(prod.statusCode,404);assert.equal(opened,1);
  const blocked=createVercelMusicHandler({env,now:()=>1000000,gatewayFactory:factory,probeFactory:()=>({...provider,metadata:async()=>({licence:'all-rights-reserved'})})});const denied=response();await blocked(request('musicProbe='+token),denied);assert.equal(denied.statusCode,410);
+});
+test('only an explicit preview-only music probe may skip existing database migrations',()=>{
+ const env={VERCEL_ENV:'preview',MUSIC_PROBE_ENABLED:'1'};assert.equal(isMusicProbeBuild(env),true);
+ for(const variant of [{},{...env,VERCEL_ENV:'production'},{...env,MUSIC_ENABLED:'1'},{...env,MUSIC_SCHEMA_ENABLED:'1'},{VERCEL_ENV:'preview'}])assert.equal(isMusicProbeBuild(variant),false);
 });
 test('gateway shutdown runs even if the invocation fails and does not expose source/key diagnostics',async()=>{
  let closed=0;const h=createVercelMusicHandler({env:{MUSIC_ENABLED:'1'},runtimeFactory:async()=>({}),gatewayFactory:()=>({async handler(){throw Error('password SECRET signed URL');},async close(){closed++;}})}),res=response();
