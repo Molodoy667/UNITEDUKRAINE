@@ -10,7 +10,7 @@ CREATE TABLE IF NOT EXISTS music_permissions (
   PRIMARY KEY(provider,external_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-CREATE TABLE IF NOT EXISTS music_tracks (
+CREATE TABLE IF NOT EXISTS music_catalog_tracks (
   id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
   provider VARCHAR(40) NOT NULL,
   external_id VARCHAR(32) NOT NULL,
@@ -48,7 +48,7 @@ CREATE TABLE IF NOT EXISTS music_stream_tickets (
   expires_at DATETIME NOT NULL,
   created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   INDEX music_ticket_expiry(expires_at),
-  CONSTRAINT music_ticket_track FOREIGN KEY(track_id) REFERENCES music_tracks(id) ON DELETE CASCADE
+  CONSTRAINT music_ticket_track FOREIGN KEY(track_id) REFERENCES music_catalog_tracks(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 CREATE TABLE IF NOT EXISTS music_playlists (
@@ -65,7 +65,7 @@ CREATE TABLE IF NOT EXISTS music_playlist_items (
   added_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY(playlist_id,track_id),
   CONSTRAINT music_item_list FOREIGN KEY(playlist_id) REFERENCES music_playlists(id) ON DELETE CASCADE,
-  CONSTRAINT music_item_track FOREIGN KEY(track_id) REFERENCES music_tracks(id) ON DELETE CASCADE
+  CONSTRAINT music_item_track FOREIGN KEY(track_id) REFERENCES music_catalog_tracks(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 CREATE TABLE IF NOT EXISTS music_listens (
@@ -77,7 +77,7 @@ CREATE TABLE IF NOT EXISTS music_listens (
   qualified TINYINT UNSIGNED NOT NULL DEFAULT 0,
   INDEX music_trend(qualified,started_at,track_id),
   INDEX music_history(account_id,started_at),
-  CONSTRAINT music_listen_track FOREIGN KEY(track_id) REFERENCES music_tracks(id) ON DELETE CASCADE
+  CONSTRAINT music_listen_track FOREIGN KEY(track_id) REFERENCES music_catalog_tracks(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 CREATE TABLE IF NOT EXISTS music_rate_limits (

@@ -5,6 +5,9 @@ project `molodoy667s-projects/unitedukraine`. The production branch is `main`.
 This adapter preserves the game's existing Music.js interface and BASS calls.
 
 Music routes reuse `api/site.js`; no thirteenth API function is added.
+The new catalog uses `music_catalog_tracks`; production's existing `music_tracks`
+belongs to the legacy player and is left untouched. Migrations 018/019 had not been
+applied to production when this collision was discovered and corrected.
 
 - `/music/catalog/<game-session>/<catalog-path>` uses the existing MySQL catalog.
 - `/music/stream/<stream-ticket>.mp3` resolves a fresh permitted source and either

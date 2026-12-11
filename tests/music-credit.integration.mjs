@@ -43,11 +43,18 @@ try {
  assert.equal(Number(identity.port),port);assert.equal(path.resolve(identity.dir).toLowerCase(),root.toLowerCase());
  await pool.query('CREATE DATABASE music_test CHARACTER SET utf8mb4');
  await pool.end();pool=mysql.createPool({host:'127.0.0.1',port,user:'root',password,database:'music_test',connectionLimit:10,timezone:'Z'});
+ // Production already has an unrelated legacy table; integration must preserve it.
+ await pool.query('CREATE TABLE music_tracks(id INT PRIMARY KEY,name VARCHAR(255),duration INT) ENGINE=InnoDB');
+ await pool.query("INSERT INTO music_tracks VALUES(1,'Existing legacy recording',180)");
+ const [[legacyBefore]]=await pool.query('SHOW CREATE TABLE music_tracks');
  const sql=await readFile(new URL('../migrations/018_music_api_ledger.sql',import.meta.url),'utf8');
  for(const statement of sql.split(/;\s*(?:\r?\n|$)/).map(x=>x.trim()).filter(Boolean))await pool.query(statement);
  const catalogSql=await readFile(new URL('../migrations/019_music_catalog.sql',import.meta.url),'utf8');
  for(const statement of catalogSql.split(/;\s*(?:\r?\n|$)/).map(x=>x.trim()).filter(Boolean))await pool.query(statement);
  checks.push('migration applies to actual isolated MariaDB');
+ const [[legacyAfter]]=await pool.query('SHOW CREATE TABLE music_tracks');assert.deepEqual(legacyAfter,legacyBefore);
+ const [[legacyRow]]=await pool.query('SELECT name,duration FROM music_tracks WHERE id=1');assert.deepEqual(legacyRow,{name:'Existing legacy recording',duration:180});
+ checks.push('new catalog schema preserves existing legacy music_tracks DDL and rows');
  const a=new MysqlMusicCreditLedger(pool,{dailyBudget:3}),b=new MysqlMusicCreditLedger(pool,{dailyBudget:3});
  const reserve=ledger=>ledger.reserve({id:randomUUID(),provider:'zapi-soundcloud',operation:'search',expectedCost:1});
  const race=await Promise.allSettled(Array.from({length:8},(_,i)=>reserve(i%2?a:b)));
@@ -72,9 +79,9 @@ try {
  const catalog=new MusicCatalog(pool,new MusicProviderRegistry().register(fake));
  assert.equal(await catalog.importTrack('zapi-soundcloud','99'),null);assert.equal(metadataCalls,0);
  for(const external of ['10','11','12'])await pool.execute("INSERT INTO music_permissions(provider,external_id,game_use,metadata_seconds,evidence,category_hint) VALUES('zapi-soundcloud',?,1,3600,'Synthetic fixture permission',?)",[external,external==='12'?4:null]);
- const imports=await Promise.all(['10','10','11','12'].map(x=>catalog.importTrack('zapi-soundcloud',x)));
+ const imports=await Promise.all(['10','10','11','12',...Array.from({length:16},(_,i)=>String(10+i%3))].map(x=>catalog.importTrack('zapi-soundcloud',x)));
  assert.equal(new Set(imports).size,3);
- const [[count]]=await pool.query('SELECT COUNT(*) n FROM music_tracks');assert.equal(count.n,3);
+ const [[count]]=await pool.query('SELECT COUNT(*) n FROM music_catalog_tracks');assert.equal(count.n,3);
  checks.push('approved importer deduplicates IDs under concurrency without merging same-name recordings');
  const initial=await catalog.list();assert.equal(initial.length,3);assert.equal(initial.find(x=>x.id===imports[3]).category[0],4);
  assert.equal(categoryFor({genre:null},null),3);assert.match(legacyName({artist:'Їжак',title:'Мій край',externalId:'1'}),/Їжак - Мій край/);
@@ -104,8 +111,8 @@ try {
  for(let n=0;n<12;n++)await catalog.limit(3,'search');await assert.rejects(catalog.limit(3,'search'),e=>e.status===429);
  checks.push('persistent search spam limits work across requests');
  const refreshed=await importMusicCatalog(catalog);assert.equal(refreshed.imported,0);
- await pool.execute('UPDATE music_tracks SET metadata_expires_at=DATE_SUB(UTC_TIMESTAMP(),INTERVAL 1 SECOND) WHERE id=?',[imports[0]]);await catalog.cleanup();
- const [[expired]]=await pool.execute('SELECT title,artist,image_url,legacy_name,available FROM music_tracks WHERE id=?',[imports[0]]);assert.equal(expired.title,'');assert.equal(expired.artist,'');assert.equal(expired.image_url,null);assert.equal(expired.available,0);assert.match(expired.legacy_name,/^expired - /);
+ await pool.execute('UPDATE music_catalog_tracks SET metadata_expires_at=DATE_SUB(UTC_TIMESTAMP(),INTERVAL 1 SECOND) WHERE id=?',[imports[0]]);await catalog.cleanup();
+ const [[expired]]=await pool.execute('SELECT title,artist,image_url,legacy_name,available FROM music_catalog_tracks WHERE id=?',[imports[0]]);assert.equal(expired.title,'');assert.equal(expired.artist,'');assert.equal(expired.image_url,null);assert.equal(expired.available,0);assert.match(expired.legacy_name,/^expired - /);
  assert.equal(await catalog.importTrack('zapi-soundcloud','10'),imports[0]);
  checks.push('retention cleanup removes expired source metadata and importer refreshes approved records');
  console.log(JSON.stringify({checks,productionTouched:false}));
