@@ -54,3 +54,6 @@ next-env.d.ts
 /.codex/
 /outputs/
 /work/
+
+# Downloaded and SHA-verified during explicitly enabled music builds only.
+/vendor/music-ffmpeg/
