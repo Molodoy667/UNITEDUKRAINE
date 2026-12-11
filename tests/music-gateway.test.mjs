@@ -33,6 +33,16 @@ test('progressive MP3 preserves the original source via a private no-store redir
   const r=await fetch(url,{redirect:'manual'});assert.equal(r.status,302);assert.match(r.headers.get('location'),/^https:\/\/cf-media\.sndcdn\.com/);assert.match(r.headers.get('cache-control'),/no-store/);
  });
 });
+test('Vercel acknowledges an authorized request before slow source lookup and forwards MP3 bytes unchanged',async()=>{
+ let release,received=0;const pending=new Promise(r=>release=r);
+ await withGateway({earlyHeaders:true,authorize:async()=>({durationMs:100000}),resolve:async()=>{await pending;return {format:'progressive',expiresAt:Date.now()+60000,audioUrl:'https://cf-media.sndcdn.com/a.mp3'};},fetchImpl:async()=>{received++;return new Response(Buffer.from('ID3-permitted-source-bytes'));}},async url=>{
+  const res=await fetch(url,{signal:AbortSignal.timeout(3000)});assert.equal(res.status,200);assert.equal(res.headers.get('content-type'),'audio/mpeg');assert.equal(received,0);
+  release();assert.equal(await res.text(),'ID3-permitted-source-bytes');assert.equal(received,1);
+ });
+});
+test('early acknowledgement still denies invalid tickets before provider access',async()=>{
+ let calls=0;await withGateway({earlyHeaders:true,authorize:async()=>{throw new MusicProviderError('invalid_stream_ticket',401);},resolve:async()=>{calls++;}},async url=>{const res=await fetch(url);assert.equal(res.status,401);assert.equal((await res.json()).error,'invalid_stream_ticket');});assert.equal(calls,0);
+});
 test('expired source links and arbitrary Range requests fail before any transcoder starts',async()=>{
  let calls=0;await withGateway({authorize:async()=>({durationMs:100000}),resolve:async()=>{calls++;return {format:'progressive',expiresAt:Date.now()-1,audioUrl:'https://cf-media.sndcdn.com/a.mp3'};}},async url=>{
   const r=await fetch(url);assert.equal(r.status,410);assert.equal((await r.json()).error,'audio_link_expired');
