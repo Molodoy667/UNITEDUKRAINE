@@ -4,6 +4,12 @@ The existing GitHub repository is `Molodoy667/UNITEDUKRAINE`, linked to Vercel
 project `molodoy667s-projects/unitedukraine`. The production branch is `main`.
 This adapter preserves the game's existing Music.js interface and BASS calls.
 
+Production acceptance on 2026-12-11: `united-rp.com.ua` served the shared game
+catalog, local search, authenticated playlists/history, session denial and the
+complete 162.9-second CC-BY recording through the installed BASS 2.4.17.0 DLL
+(silent output device; final playback position 162.9518 seconds). This does not
+replace an in-game GTA/Android test after the operator restarts the server.
+
 Music routes reuse `api/site.js`; no thirteenth API function is added.
 The new catalog uses `music_catalog_tracks`; production's existing `music_tracks`
 belongs to the legacy player and is left untouched. Migrations 018/019 had not been
@@ -11,7 +17,13 @@ applied to production when this collision was discovered and corrected.
 
 - `/music/catalog/<game-session>/<catalog-path>` uses the existing MySQL catalog.
 - `/music/stream/<stream-ticket>.mp3` resolves a fresh permitted source and either
-  redirects to progressive MP3 or converts unencrypted HLS to MP3 in memory.
+  forwards progressive MP3 bytes or converts unencrypted HLS to MP3 in memory.
+
+After validating a stream ticket, Vercel flushes HTTP headers before provider/DB
+work. This fixes the observed BASS default five-second connection timeout without
+changing BASS settings or adding audio. The measured first response fell from
+6334ms to327ms. Subsequent failures close the stream; the existing native failure
+event handles unavailable audio. Standalone mode retains its MP3 redirect behavior.
 
 The function has a 300-second Vercel limit. Its own deadline is 280 seconds and
 FFmpeg is limited to 270 seconds of processing time. These are wall-clock limits,
