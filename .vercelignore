@@ -1,0 +1,13 @@
+.git/
+.env*
+.agents/
+.codex/
+.sites-runtime/
+.wrangler/
+node_modules/
+dist/
+work/
+outputs/
+coverage/
+vendor/music-ffmpeg/
+*.log
