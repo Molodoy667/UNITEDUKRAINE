@@ -37,6 +37,12 @@ test('only an explicit preview-only music probe may skip existing database migra
  const env={VERCEL_ENV:'preview',MUSIC_PROBE_ENABLED:'1'};assert.equal(isMusicProbeBuild(env),true);
  for(const variant of [{},{...env,VERCEL_ENV:'production'},{...env,MUSIC_ENABLED:'1'},{...env,MUSIC_SCHEMA_ENABLED:'1'},{VERCEL_ENV:'preview'}])assert.equal(isMusicProbeBuild(variant),false);
 });
+test('daily importer requires a private cron credential and explicit enablement before DB/provider access',async()=>{
+ let calls=0;const secret='d'.repeat(40),env={MUSIC_ENABLED:'1',MUSIC_IMPORT_ENABLED:'1',CRON_SECRET:secret};
+ const h=createVercelMusicHandler({env,runtimeFactory:async()=>{calls++;return {catalog:{marker:true}};},importer:async(catalog,options)=>{assert.equal(catalog.marker,true);assert.equal(options.limit,5);return {imported:1};}});
+ const blocked=response();await h(request('musicImport=1'),blocked);assert.equal(blocked.statusCode,401);assert.equal(calls,0);
+ const req=request('musicImport=1');req.headers.authorization='Bearer '+secret;const ok=response();await h(req,ok);assert.equal(ok.statusCode,200);assert.deepEqual(JSON.parse(ok.body),{imported:1});assert.equal(calls,1);
+});
 test('gateway shutdown runs even if the invocation fails and does not expose source/key diagnostics',async()=>{
  let closed=0;const h=createVercelMusicHandler({env:{MUSIC_ENABLED:'1'},runtimeFactory:async()=>({}),gatewayFactory:()=>({async handler(){throw Error('password SECRET signed URL');},async close(){closed++;}})}),res=response();
  await h(request('musicStream='+'a'.repeat(48)),res);assert.equal(closed,1);assert.deepEqual(JSON.parse(res.body),{error:'music_unavailable'});

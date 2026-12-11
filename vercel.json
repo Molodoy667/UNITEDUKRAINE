@@ -9,6 +9,7 @@
   "env": {
     "ADMIN_BRIDGE_ID": "united-main"
   },
+  "crons": [{ "path": "/api/site?scope=music&musicImport=1", "schedule": "0 3 * * *" }],
   "rewrites": [
     { "source": "/music/catalog/:musicSession/:musicPath*", "destination": "/api/site?scope=music&musicSession=:musicSession&musicPath=:musicPath*" },
     { "source": "/music/stream/:musicStream.mp3", "destination": "/api/site?scope=music&musicStream=:musicStream" },

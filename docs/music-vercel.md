@@ -14,9 +14,11 @@ The function has a 300-second Vercel limit. Its own deadline is 280 seconds and
 FFmpeg is limited to 270 seconds of processing time. These are wall-clock limits,
 not a guarantee about track duration or concurrent audience capacity. A live
 preview test is required before enabling the game. Audio is never saved to disk.
-Serverless execution does not provide the standalone importer's periodic loop.
-Run `importMusicCatalog` from an authorized scheduled job or operator command;
-do not assume an hourly importer runs automatically on Hobby.
+The scheduled importer runs once daily on Hobby (03:00 UTC, approximate timing).
+It requires `MUSIC_ENABLED=1`, `MUSIC_IMPORT_ENABLED=1`, and a private `CRON_SECRET`
+of at least 32 characters. Until enabled it cannot access the database/provider.
+Each run refreshes at most five operator-approved references, within the shared
+daily credit budget. Preview deployments do not run Vercel cron jobs.
 
 ## Backend environment
 
