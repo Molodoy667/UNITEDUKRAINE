@@ -75,7 +75,7 @@ try {
  const [[total]]=await pool.query('SELECT spent,reserved FROM music_api_budget');assert.equal(total.spent,3);assert.equal(total.reserved,0);
  checks.push('only a verified free failure releases budget for another request');
  let metadataCalls=0,searchCalls=0;
- const fake={id:'zapi-soundcloud',async metadata(externalId){metadataCalls++;return {externalId,title:'Song',artist:'Artist',sourceUrl:'https://soundcloud.com/artist/song',image:null,licence:'cc-by',genre:null,fullDurationMs:162900,releasedAt:'2026-12-01T00:00:00Z',previewOnly:false,streamable:true};},async search(){searchCalls++;return {items:[{provider:'zapi-soundcloud',externalId:'99'}]};},async audio(){throw Error('Not part of SQL test');}};
+ const fake={id:'zapi-soundcloud',async metadata(externalId){metadataCalls++;return {externalId,title:'Song',artist:'Artist',sourceUrl:'https://soundcloud.com/artist/song',image:null,licence:'cc-by',genre:null,fullDurationMs:162900,releasedAt:'2026-12-01T00:00:00Z',previewOnly:false,streamable:true};},async search(){searchCalls++;return {items:[{provider:'zapi-soundcloud',externalId:'99',title:'Discovered recording',artist:'External creator',fullDurationMs:180000,sourceUrl:'https://soundcloud.com/external/recording'}]};},async audio(){throw Error('Not part of SQL test');}};
  const catalog=new MusicCatalog(pool,new MusicProviderRegistry().register(fake));
  assert.equal(await catalog.importTrack('zapi-soundcloud','99'),null);assert.equal(metadataCalls,0);
  for(const external of ['10','11','12'])await pool.execute("INSERT INTO music_permissions(provider,external_id,game_use,metadata_seconds,evidence,category_hint) VALUES('zapi-soundcloud',?,1,3600,'Synthetic fixture permission',?)",[external,external==='12'?4:null]);
@@ -86,7 +86,8 @@ try {
  const initial=await catalog.list();assert.equal(initial.length,3);assert.equal(initial.find(x=>x.id===imports[3]).category[0],4);
  assert.equal(categoryFor({genre:null},null),3);assert.match(legacyName({artist:'Їжак',title:'Мій край',externalId:'1'}),/Їжак - Мій край/);
  assert.equal((await catalog.search(1,'Song')).length,3);assert.equal(searchCalls,0);
- assert.equal((await catalog.search(1,'Missing')).length,0);assert.equal(searchCalls,1);
+ const discovered=await catalog.search(1,'Missing');assert.equal(discovered.length,1);assert.equal(searchCalls,1);assert.ok(discovered[0].id<0);assert.equal(discovered[0].playable,false);
+ const [[unapproved]]=await pool.query("SELECT COUNT(*) n FROM music_catalog_tracks WHERE external_id='99'");assert.equal(unapproved.n,0);
  checks.push('local search precedes paid fallback, and unknown genres/languages are not invented');
  const playlist=await catalog.playlist(1,'Збережене');await catalog.setPlaylistTrack(1,playlist,imports[0]);await catalog.setPlaylistTrack(1,playlist,imports[0]);
  assert.equal((await catalog.playlistTracks(1,playlist)).length,1);
