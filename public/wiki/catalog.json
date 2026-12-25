@@ -4694,7 +4694,13 @@
       ],
       "name": "Porshe Cayenne",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 104
+      }
     },
     {
       "id": 401,
@@ -4706,7 +4712,13 @@
       ],
       "name": "IG 2712",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 50
+      }
     },
     {
       "id": 402,
@@ -4718,19 +4730,36 @@
       ],
       "name": "Mercedes E63 AMG",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 66
+      }
     },
     {
       "id": 403,
       "images": [
         {
+          "src": "/wiki/cars/cards/403.webp",
+          "variant": null
+        },
+        {
           "src": "/wiki/cars/403.webp",
           "variant": null
         }
       ],
-      "name": "ZIL Сідельний тягач",
+      "name": "DAF XF 105",
       "year": 1992,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 2,
+        "year": 2010,
+        "fuel": "Дизель",
+        "tankLiters": 870
+      }
     },
     {
       "id": 404,
@@ -4746,7 +4775,13 @@
       ],
       "name": "Volvo 940",
       "year": 1990,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1990,
+        "fuel": "Дизель",
+        "tankLiters": 75
+      }
     },
     {
       "id": 405,
@@ -4762,7 +4797,13 @@
       ],
       "name": "Audi RS-6 Avant",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2002,
+        "fuel": "А-98",
+        "tankLiters": 75
+      }
     },
     {
       "id": 406,
@@ -4774,7 +4815,13 @@
       ],
       "name": "ZIL 130",
       "year": 1963,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "year": 1963,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 407,
@@ -4786,7 +4833,12 @@
       ],
       "name": "KAMAZ Пожежна машина",
       "year": 2022,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2022,
+        "fuel": "А-92",
+        "tankLiters": 100
+      }
     },
     {
       "id": 408,
@@ -4798,7 +4850,12 @@
       ],
       "name": "Сміттєвоз",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 100
+      }
     },
     {
       "id": 409,
@@ -4810,7 +4867,12 @@
       ],
       "name": "RollsRoyce",
       "year": 2003,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2003,
+        "fuel": "А-98",
+        "tankLiters": 100
+      }
     },
     {
       "id": 410,
@@ -4826,11 +4888,21 @@
       ],
       "name": "Mercedes C63S",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2019,
+        "fuel": "А-98",
+        "tankLiters": 150
+      }
     },
     {
       "id": 411,
       "images": [
+        {
+          "src": "/wiki/cars/cards/411.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/411.webp",
           "variant": null
@@ -4842,11 +4914,22 @@
       ],
       "name": "Mitsubishi EVO",
       "year": 2016,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2016,
+        "fuel": "А-95",
+        "tankLiters": 50
+      }
     },
     {
       "id": 412,
       "images": [
+        {
+          "src": "/wiki/cars/cards/412.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/412.webp",
           "variant": null
@@ -4858,7 +4941,13 @@
       ],
       "name": "Mercedes W123",
       "year": 1975,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1975,
+        "fuel": "А-92",
+        "tankLiters": 65
+      }
     },
     {
       "id": 413,
@@ -4870,7 +4959,12 @@
       ],
       "name": "PAZ 672",
       "year": 1970,
-      "vehicleType": "bus"
+      "vehicleType": "bus",
+      "vehicleSpecs": {
+        "year": 1970,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 414,
@@ -4882,7 +4976,12 @@
       ],
       "name": "LIAZ 5256",
       "year": 1988,
-      "vehicleType": "bus"
+      "vehicleType": "bus",
+      "vehicleSpecs": {
+        "year": 1988,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 415,
@@ -4894,7 +4993,13 @@
       ],
       "name": "Lamborghini Aventador",
       "year": 2011,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2011,
+        "fuel": "А-98",
+        "tankLiters": 150
+      }
     },
     {
       "id": 416,
@@ -4906,7 +5011,12 @@
       ],
       "name": "Швидка допомога",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 417,
@@ -4918,7 +5028,12 @@
       ],
       "name": "Leviathn",
       "year": 2000,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 418,
@@ -4930,7 +5045,12 @@
       ],
       "name": "Moonbeam",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 419,
@@ -4944,10 +5064,16 @@
           "variant": null
         }
       ],
-      "name": "Ford-хетчбек (модель не підтверджена)",
+      "name": "Ford Focus RS",
       "year": null,
-      "nameNote": "Прев’ю показує Ford, але назва Opel Astra GTC у довіднику суперечить зображенню.",
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 2009,
+        "fuel": "А-95",
+        "tankLiters": 62
+      }
     },
     {
       "id": 420,
@@ -4959,7 +5085,12 @@
       ],
       "name": "Таксі",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 421,
@@ -4975,11 +5106,21 @@
       ],
       "name": "Peugeot Peugeot 406",
       "year": 2005,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 2005,
+        "fuel": "А-92",
+        "tankLiters": 70
+      }
     },
     {
       "id": 422,
       "images": [
+        {
+          "src": "/wiki/cars/cards/422.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/422.webp",
           "variant": null
@@ -4991,7 +5132,13 @@
       ],
       "name": "Jeep GC",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 2002,
+        "fuel": "Дизель",
+        "tankLiters": 87
+      }
     },
     {
       "id": 423,
@@ -5003,7 +5150,12 @@
       ],
       "name": "MrWhoop",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 424,
@@ -5015,7 +5167,14 @@
       ],
       "name": "YAMAHA Wolverine",
       "year": 2015,
-      "vehicleType": "atv"
+      "vehicleType": "atv",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2015,
+        "fuel": "А-95",
+        "tankLiters": 20
+      }
     },
     {
       "id": 425,
@@ -5027,11 +5186,20 @@
       ],
       "name": "Hunter",
       "year": 2000,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 426,
       "images": [
+        {
+          "src": "/wiki/cars/cards/426.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/426.webp",
           "variant": null
@@ -5043,7 +5211,13 @@
       ],
       "name": "Daewoo Matiz L",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 427,
@@ -5055,7 +5229,13 @@
       ],
       "name": "Enforcer",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 428,
@@ -5067,7 +5247,13 @@
       ],
       "name": "Ford Інкасаторський автомобіль",
       "year": 2010,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2010,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 429,
@@ -5103,7 +5289,13 @@
       ],
       "name": "Maybach X222",
       "year": 2015,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2015,
+        "fuel": "А-98",
+        "tankLiters": 80
+      }
     },
     {
       "id": 430,
@@ -5115,7 +5307,12 @@
       ],
       "name": "Predator",
       "year": 2000,
-      "vehicleType": "boat"
+      "vehicleType": "boat",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 431,
@@ -5127,7 +5324,12 @@
       ],
       "name": "LIAZ 677",
       "year": 2000,
-      "vehicleType": "bus"
+      "vehicleType": "bus",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 432,
@@ -5139,7 +5341,12 @@
       ],
       "name": "Танк",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 433,
@@ -5151,7 +5358,12 @@
       ],
       "name": "KRAZ Військовий транспорт",
       "year": 2022,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2022,
+        "fuel": "А-92",
+        "tankLiters": 100
+      }
     },
     {
       "id": 434,
@@ -5163,7 +5375,12 @@
       ],
       "name": "Hot Rod",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 435,
@@ -5175,11 +5392,19 @@
       ],
       "name": "Прицеп",
       "year": 2000,
-      "vehicleType": "trailer"
+      "vehicleType": "trailer",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "year": 2000
+      }
     },
     {
       "id": 436,
       "images": [
+        {
+          "src": "/wiki/cars/cards/436.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/436.webp",
           "variant": null
@@ -5231,7 +5456,13 @@
       ],
       "name": "KIA Rio",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 2000,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 437,
@@ -5243,11 +5474,20 @@
       ],
       "name": "Икарус",
       "year": 2000,
-      "vehicleType": "bus"
+      "vehicleType": "bus",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 438,
       "images": [
+        {
+          "src": "/wiki/cars/cards/438.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/438.webp",
           "variant": null
@@ -5259,7 +5499,12 @@
       ],
       "name": "Таксі",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 439,
@@ -5275,11 +5520,21 @@
       ],
       "name": "LADA 2101",
       "year": 1970,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1970,
+        "fuel": "А-92",
+        "tankLiters": 39
+      }
     },
     {
       "id": 440,
       "images": [
+        {
+          "src": "/wiki/cars/cards/440.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/440.webp",
           "variant": null
@@ -5287,7 +5542,10 @@
       ],
       "name": "Rumpo",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000
+      }
     },
     {
       "id": 441,
@@ -5299,7 +5557,12 @@
       ],
       "name": "RCcar",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 442,
@@ -5315,7 +5578,12 @@
       ],
       "name": "GAZ М20",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 443,
@@ -5327,11 +5595,20 @@
       ],
       "name": "Автовоз",
       "year": 2000,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 444,
       "images": [
+        {
+          "src": "/wiki/cars/cards/444.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/444.webp",
           "variant": null
@@ -5339,7 +5616,12 @@
       ],
       "name": "БРДМ",
       "year": 2023,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2023,
+        "fuel": "Дизель",
+        "tankLiters": 82
+      }
     },
     {
       "id": 445,
@@ -5355,7 +5637,13 @@
       ],
       "name": "SKODA Octavia RS",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 55
+      }
     },
     {
       "id": 446,
@@ -5367,7 +5655,13 @@
       ],
       "name": "Scania Squalo",
       "year": 2014,
-      "vehicleType": "boat"
+      "vehicleType": "boat",
+      "vehicleSpecs": {
+        "dealerClass": "VIP водний",
+        "year": 2014,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 447,
@@ -5379,7 +5673,12 @@
       ],
       "name": "Водний гелікоптер",
       "year": 2000,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 448,
@@ -5391,7 +5690,12 @@
       ],
       "name": "Pizzaboy",
       "year": 2000,
-      "vehicleType": "moped"
+      "vehicleType": "moped",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 449,
@@ -5403,7 +5707,12 @@
       ],
       "name": "Цистерна",
       "year": 2000,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 450,
@@ -5415,7 +5724,11 @@
       ],
       "name": "Прицеп",
       "year": 2000,
-      "vehicleType": "trailer"
+      "vehicleType": "trailer",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "year": 2000
+      }
     },
     {
       "id": 451,
@@ -5427,7 +5740,13 @@
       ],
       "name": "Ferrari 488 GTB",
       "year": 2012,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2012,
+        "fuel": "А-98",
+        "tankLiters": 92
+      }
     },
     {
       "id": 452,
@@ -5439,7 +5758,13 @@
       ],
       "name": "Scania Speeder",
       "year": 2000,
-      "vehicleType": "boat"
+      "vehicleType": "boat",
+      "vehicleSpecs": {
+        "dealerClass": "VIP водний",
+        "year": 2000,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 453,
@@ -5451,7 +5776,12 @@
       ],
       "name": "Reefer",
       "year": 2000,
-      "vehicleType": "boat"
+      "vehicleType": "boat",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 454,
@@ -5463,7 +5793,13 @@
       ],
       "name": "Scania Tropic",
       "year": 2000,
-      "vehicleType": "boat"
+      "vehicleType": "boat",
+      "vehicleSpecs": {
+        "dealerClass": "VIP водний",
+        "year": 2000,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 455,
@@ -5475,11 +5811,20 @@
       ],
       "name": "Грейдер",
       "year": 2000,
-      "vehicleType": "construction"
+      "vehicleType": "construction",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 456,
       "images": [
+        {
+          "src": "/wiki/cars/cards/456.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/456.webp",
           "variant": null
@@ -5487,7 +5832,13 @@
       ],
       "name": "GAZ NEXT",
       "year": 2013,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "year": 2013,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 457,
@@ -5499,11 +5850,20 @@
       ],
       "name": "Гольфкар",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 458,
       "images": [
+        {
+          "src": "/wiki/cars/cards/458.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/458.webp",
           "variant": null
@@ -5511,7 +5871,14 @@
       ],
       "name": "Audi A4",
       "year": 2001,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2001,
+        "fuel": "А-92",
+        "tankLiters": 62
+      }
     },
     {
       "id": 459,
@@ -5523,7 +5890,13 @@
       ],
       "name": "Mercedes Vito",
       "year": 2003,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "year": 2003,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 460,
@@ -5535,11 +5908,20 @@
       ],
       "name": "Гідролітак",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 461,
       "images": [
+        {
+          "src": "/wiki/cars/cards/461.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/461.webp",
           "variant": null
@@ -5547,11 +5929,21 @@
       ],
       "name": "Honda CB 750",
       "year": 1992,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "year": 1992,
+        "fuel": "А-92",
+        "tankLiters": 150
+      }
     },
     {
       "id": 462,
       "images": [
+        {
+          "src": "/wiki/cars/cards/462.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/462.webp",
           "variant": null
@@ -5559,7 +5951,13 @@
       ],
       "name": "BIKE Scooter",
       "year": 2000,
-      "vehicleType": "moped"
+      "vehicleType": "moped",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 150
+      }
     },
     {
       "id": 463,
@@ -5571,7 +5969,13 @@
       ],
       "name": "Harley Company Chopper",
       "year": 2010,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "year": 2010,
+        "fuel": "А-95",
+        "tankLiters": 150
+      }
     },
     {
       "id": 464,
@@ -5583,7 +5987,10 @@
       ],
       "name": "RCplane",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000
+      }
     },
     {
       "id": 465,
@@ -5595,7 +6002,10 @@
       ],
       "name": "RCheli",
       "year": 2000,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "year": 2000
+      }
     },
     {
       "id": 466,
@@ -5671,7 +6081,13 @@
       ],
       "name": "BMW G30",
       "year": 2017,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2017,
+        "fuel": "А-95",
+        "tankLiters": 66
+      }
     },
     {
       "id": 467,
@@ -5683,11 +6099,21 @@
       ],
       "name": "LADA 2107",
       "year": 1982,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1982,
+        "fuel": "А-92",
+        "tankLiters": 39
+      }
     },
     {
       "id": 468,
       "images": [
+        {
+          "src": "/wiki/cars/cards/468.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/468.webp",
           "variant": null
@@ -5695,7 +6121,13 @@
       ],
       "name": "Motocross",
       "year": 2000,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 150
+      }
     },
     {
       "id": 469,
@@ -5707,11 +6139,21 @@
       ],
       "name": "Robinson R22",
       "year": 2003,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "dealerClass": "VIP повітряний",
+        "year": 2003,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 470,
       "images": [
+        {
+          "src": "/wiki/cars/cards/470.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/470.webp",
           "variant": null
@@ -5720,11 +6162,20 @@
       "name": "Військовий позашляховик",
       "year": null,
       "vehicleType": "special",
-      "nameNote": "Опис за зображенням; точну модель неможливо підтвердити за довідником."
+      "nameNote": "Опис за зображенням; точну модель неможливо підтвердити за довідником.",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 471,
       "images": [
+        {
+          "src": "/wiki/cars/cards/471.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/471.webp",
           "variant": null
@@ -5732,7 +6183,13 @@
       ],
       "name": "Motocross MOBILE",
       "year": 2000,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 150
+      }
     },
     {
       "id": 472,
@@ -5744,7 +6201,12 @@
       ],
       "name": "Coastg",
       "year": 2000,
-      "vehicleType": "boat"
+      "vehicleType": "boat",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 473,
@@ -5756,7 +6218,13 @@
       ],
       "name": "Scania Dinghy",
       "year": 2000,
-      "vehicleType": "boat"
+      "vehicleType": "boat",
+      "vehicleSpecs": {
+        "dealerClass": "VIP водний",
+        "year": 2000,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 474,
@@ -5812,7 +6280,12 @@
       ],
       "name": "Volkswagen",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 475,
@@ -5824,7 +6297,13 @@
       ],
       "name": "BMW X5",
       "year": 1999,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 1999,
+        "fuel": "А-95",
+        "tankLiters": 93
+      }
     },
     {
       "id": 476,
@@ -5836,7 +6315,12 @@
       ],
       "name": "Винищувач",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 477,
@@ -5848,7 +6332,13 @@
       ],
       "name": "Mazda RX-7",
       "year": 1992,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 1992,
+        "fuel": "А-95",
+        "tankLiters": 76
+      }
     },
     {
       "id": 478,
@@ -5860,7 +6350,13 @@
       ],
       "name": "IG 27151",
       "year": 1972,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1972,
+        "fuel": "А-92",
+        "tankLiters": 46
+      }
     },
     {
       "id": 479,
@@ -5876,7 +6372,13 @@
       ],
       "name": "Renalut Logan",
       "year": 2016,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 2016,
+        "fuel": "А-95",
+        "tankLiters": 50
+      }
     },
     {
       "id": 480,
@@ -5888,7 +6390,13 @@
       ],
       "name": "Audi R8",
       "year": 2006,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2006,
+        "fuel": "А-98",
+        "tankLiters": 80
+      }
     },
     {
       "id": 481,
@@ -5900,7 +6408,11 @@
       ],
       "name": "BMX",
       "year": 1995,
-      "vehicleType": "bicycle"
+      "vehicleType": "bicycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "year": 1995
+      }
     },
     {
       "id": 482,
@@ -5912,7 +6424,12 @@
       ],
       "name": "GAZ",
       "year": 2003,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "year": 2003,
+        "fuel": "А-92",
+        "tankLiters": 150
+      }
     },
     {
       "id": 483,
@@ -5924,7 +6441,12 @@
       ],
       "name": "PAZ 3205",
       "year": 2000,
-      "vehicleType": "bus"
+      "vehicleType": "bus",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 484,
@@ -5936,7 +6458,12 @@
       ],
       "name": "Теплохід",
       "year": 2000,
-      "vehicleType": "boat"
+      "vehicleType": "boat",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 485,
@@ -5948,7 +6475,12 @@
       ],
       "name": "Аеродинамічний транспорт",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 486,
@@ -5960,7 +6492,12 @@
       ],
       "name": "Бульдозер",
       "year": 2000,
-      "vehicleType": "construction"
+      "vehicleType": "construction",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 487,
@@ -5972,7 +6509,13 @@
       ],
       "name": "Robinson R44",
       "year": 1992,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "dealerClass": "VIP повітряний",
+        "year": 1992,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 488,
@@ -5984,7 +6527,12 @@
       ],
       "name": "News Верт",
       "year": 2000,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 489,
@@ -5996,7 +6544,13 @@
       ],
       "name": "Toyota TLC 200",
       "year": 2007,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2007,
+        "fuel": "А-95",
+        "tankLiters": 93
+      }
     },
     {
       "id": 490,
@@ -6008,7 +6562,13 @@
       ],
       "name": "Land Rover Vogue",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2019,
+        "fuel": "А-98",
+        "tankLiters": 150
+      }
     },
     {
       "id": 491,
@@ -6024,7 +6584,13 @@
       ],
       "name": "Honda Civic Si",
       "year": 2001,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 2001,
+        "fuel": "А-95",
+        "tankLiters": 42
+      }
     },
     {
       "id": 492,
@@ -6036,7 +6602,13 @@
       ],
       "name": "LADA 2109",
       "year": 1987,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1987,
+        "fuel": "А-92",
+        "tankLiters": 43
+      }
     },
     {
       "id": 493,
@@ -6048,7 +6620,13 @@
       ],
       "name": "Jaguar Jetmax",
       "year": 2010,
-      "vehicleType": "boat"
+      "vehicleType": "boat",
+      "vehicleSpecs": {
+        "dealerClass": "VIP водний",
+        "year": 2010,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 494,
@@ -6060,7 +6638,13 @@
       ],
       "name": "Dodge Challanger",
       "year": 2010,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2010,
+        "fuel": "А-95",
+        "tankLiters": 75
+      }
     },
     {
       "id": 495,
@@ -6072,11 +6656,21 @@
       ],
       "name": "Ford Start Raptor",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 496,
       "images": [
+        {
+          "src": "/wiki/cars/cards/496.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/496.webp",
           "variant": null
@@ -6084,7 +6678,13 @@
       ],
       "name": "Opel Ascona",
       "year": 1970,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1970,
+        "fuel": "А-92",
+        "tankLiters": 61
+      }
     },
     {
       "id": 497,
@@ -6096,7 +6696,12 @@
       ],
       "name": "Polmav",
       "year": 2000,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 498,
@@ -6108,11 +6713,20 @@
       ],
       "name": "Поліцейський гелікоптер",
       "year": 2000,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 499,
       "images": [
+        {
+          "src": "/wiki/cars/cards/499.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/499.webp",
           "variant": null
@@ -6120,11 +6734,21 @@
       ],
       "name": "GAZ NEXT",
       "year": 1989,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "year": 1989,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 500,
       "images": [
+        {
+          "src": "/wiki/cars/cards/500.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/500.webp",
           "variant": null
@@ -6132,7 +6756,12 @@
       ],
       "name": "UAZ Hunter",
       "year": 2003,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2003,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 501,
@@ -6144,7 +6773,12 @@
       ],
       "name": "RCgobl",
       "year": 2000,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 502,
@@ -6156,7 +6790,13 @@
       ],
       "name": "RollsRoyce Wraith",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2013,
+        "fuel": "А-98",
+        "tankLiters": 83
+      }
     },
     {
       "id": 503,
@@ -6168,11 +6808,22 @@
       ],
       "name": "Nissan GT-R",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2022,
+        "fuel": "А-98",
+        "tankLiters": 74
+      }
     },
     {
       "id": 504,
       "images": [
+        {
+          "src": "/wiki/cars/cards/504.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/504.webp",
           "variant": null
@@ -6180,7 +6831,12 @@
       ],
       "name": "Bloodra",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 505,
@@ -6192,7 +6848,13 @@
       ],
       "name": "Bentley Bentyaga",
       "year": 2015,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2015,
+        "fuel": "А-98",
+        "tankLiters": 85
+      }
     },
     {
       "id": 506,
@@ -6204,7 +6866,13 @@
       ],
       "name": "Porshe 911",
       "year": 2011,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2011,
+        "fuel": "А-98",
+        "tankLiters": 68
+      }
     },
     {
       "id": 507,
@@ -6216,11 +6884,21 @@
       ],
       "name": "BMW E34",
       "year": 1988,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 1988,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 508,
       "images": [
+        {
+          "src": "/wiki/cars/cards/508.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/508.webp",
           "variant": null
@@ -6228,7 +6906,13 @@
       ],
       "name": "Ford Start Raptor",
       "year": 2008,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 2008,
+        "fuel": "Дизель",
+        "tankLiters": 100
+      }
     },
     {
       "id": 509,
@@ -6240,7 +6924,12 @@
       ],
       "name": "BIKE Bike",
       "year": 2000,
-      "vehicleType": "bicycle"
+      "vehicleType": "bicycle",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 510,
@@ -6252,7 +6941,11 @@
       ],
       "name": "BIKE Bike",
       "year": 2000,
-      "vehicleType": "bicycle"
+      "vehicleType": "bicycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "year": 2000
+      }
     },
     {
       "id": 511,
@@ -6264,7 +6957,12 @@
       ],
       "name": "Be",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 512,
@@ -6276,7 +6974,12 @@
       ],
       "name": "Cropdast",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 513,
@@ -6288,11 +6991,20 @@
       ],
       "name": "Stunt",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 514,
       "images": [
+        {
+          "src": "/wiki/cars/cards/514.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/514.webp",
           "variant": null
@@ -6300,11 +7012,21 @@
       ],
       "name": "GAZ 5410",
       "year": 1980,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "year": 1980,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 515,
       "images": [
+        {
+          "src": "/wiki/cars/cards/515.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/515.webp",
           "variant": null
@@ -6312,7 +7034,14 @@
       ],
       "name": "Volvo FH",
       "year": 2013,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 2,
+        "year": 2024,
+        "fuel": "Дизель",
+        "tankLiters": 1100
+      }
     },
     {
       "id": 516,
@@ -6324,11 +7053,21 @@
       ],
       "name": "Ford Start Focus 3",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 55
+      }
     },
     {
       "id": 517,
       "images": [
+        {
+          "src": "/wiki/cars/cards/517.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/517.webp",
           "variant": null
@@ -6336,11 +7075,20 @@
       ],
       "name": "РАФ Латвия",
       "year": 2000,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 518,
       "images": [
+        {
+          "src": "/wiki/cars/cards/518.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/518.webp",
           "variant": null
@@ -6348,7 +7096,12 @@
       ],
       "name": "ERAZ",
       "year": 1966,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "year": 1966,
+        "fuel": "А-92",
+        "tankLiters": 150
+      }
     },
     {
       "id": 519,
@@ -6360,7 +7113,12 @@
       ],
       "name": "Shamal",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 520,
@@ -6372,11 +7130,20 @@
       ],
       "name": "Винищувач",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 521,
       "images": [
+        {
+          "src": "/wiki/cars/cards/521.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/521.webp",
           "variant": null
@@ -6384,11 +7151,21 @@
       ],
       "name": "IG",
       "year": 1972,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "year": 2008,
+        "fuel": "А-95",
+        "tankLiters": 30
+      }
     },
     {
       "id": 522,
       "images": [
+        {
+          "src": "/wiki/cars/cards/522.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/522.webp",
           "variant": null
@@ -6396,7 +7173,14 @@
       ],
       "name": "Ducati Desmosed. RR",
       "year": 2008,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2008,
+        "fuel": "А-95",
+        "tankLiters": 30
+      }
     },
     {
       "id": 523,
@@ -6408,7 +7192,13 @@
       ],
       "name": "Поліцейський мотоцикл",
       "year": 2000,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 524,
@@ -6420,11 +7210,20 @@
       ],
       "name": "Цементовоз",
       "year": 2000,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 525,
       "images": [
+        {
+          "src": "/wiki/cars/cards/525.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/525.webp",
           "variant": null
@@ -6432,7 +7231,13 @@
       ],
       "name": "Евакуатор",
       "year": 2000,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 526,
@@ -6444,11 +7249,21 @@
       ],
       "name": "Ford Start Sierra",
       "year": 1994,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1994,
+        "fuel": "А-92",
+        "tankLiters": 60
+      }
     },
     {
       "id": 527,
       "images": [
+        {
+          "src": "/wiki/cars/cards/527.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/527.webp",
           "variant": null
@@ -6456,7 +7271,14 @@
       ],
       "name": "Volkswagen Golf 2",
       "year": 1992,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 2,
+        "year": 1992,
+        "fuel": "А-92",
+        "tankLiters": 60
+      }
     },
     {
       "id": 528,
@@ -6468,7 +7290,11 @@
       ],
       "name": "Катафалк",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-95"
+      }
     },
     {
       "id": 529,
@@ -6480,7 +7306,12 @@
       ],
       "name": "W126",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 530,
@@ -6492,7 +7323,12 @@
       ],
       "name": "Навантажувач",
       "year": 2000,
-      "vehicleType": "construction"
+      "vehicleType": "construction",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 531,
@@ -6504,7 +7340,12 @@
       ],
       "name": "Трактор",
       "year": 2000,
-      "vehicleType": "construction"
+      "vehicleType": "construction",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 532,
@@ -6516,7 +7357,12 @@
       ],
       "name": "Комбайн",
       "year": 2000,
-      "vehicleType": "construction"
+      "vehicleType": "construction",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 533,
@@ -6532,7 +7378,14 @@
       ],
       "name": "Audi TTRS",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2018,
+        "fuel": "А-98",
+        "tankLiters": 55
+      }
     },
     {
       "id": 534,
@@ -6544,7 +7397,13 @@
       ],
       "name": "BMW E30",
       "year": 1994,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1994,
+        "fuel": "А-95",
+        "tankLiters": 55
+      }
     },
     {
       "id": 535,
@@ -6556,7 +7415,11 @@
       ],
       "name": "Impreza WRX",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-95"
+      }
     },
     {
       "id": 536,
@@ -6568,7 +7431,13 @@
       ],
       "name": "Volvo 240",
       "year": 1993,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1993,
+        "fuel": "А-92",
+        "tankLiters": 60
+      }
     },
     {
       "id": 537,
@@ -6580,7 +7449,12 @@
       ],
       "name": "Blade",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 538,
@@ -6592,7 +7466,11 @@
       ],
       "name": "Потяг",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92"
+      }
     },
     {
       "id": 539,
@@ -6604,7 +7482,12 @@
       ],
       "name": "Судно на повітряній подушці",
       "year": 2000,
-      "vehicleType": "boat"
+      "vehicleType": "boat",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 540,
@@ -6616,11 +7499,21 @@
       ],
       "name": "Mercedes E55",
       "year": 2003,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 2003,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 541,
       "images": [
+        {
+          "src": "/wiki/cars/cards/541.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/541.webp",
           "variant": null
@@ -6628,7 +7521,13 @@
       ],
       "name": "Ferrari Portofino",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2013,
+        "fuel": "А-98",
+        "tankLiters": 92
+      }
     },
     {
       "id": 542,
@@ -6640,7 +7539,13 @@
       ],
       "name": "LUAZ 969",
       "year": 1996,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1996,
+        "fuel": "А-92",
+        "tankLiters": 34
+      }
     },
     {
       "id": 543,
@@ -6652,11 +7557,20 @@
       ],
       "name": "Tesla Model S",
       "year": 2009,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2009,
+        "fuel": "Електро"
+      }
     },
     {
       "id": 544,
       "images": [
+        {
+          "src": "/wiki/cars/cards/544.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/544.webp",
           "variant": null
@@ -6664,7 +7578,13 @@
       ],
       "name": "Mercedes Unimog МЧС",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2022,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 545,
@@ -6676,7 +7596,12 @@
       ],
       "name": "Moskvich АЗЛК-400",
       "year": 1946,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 1946,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 546,
@@ -6692,7 +7617,13 @@
       ],
       "name": "IG ИЖ Комби",
       "year": 1973,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1973,
+        "fuel": "А-92",
+        "tankLiters": 46
+      }
     },
     {
       "id": 547,
@@ -6704,7 +7635,14 @@
       ],
       "name": "Audi 80 Avant",
       "year": 1996,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 1996,
+        "fuel": "Дизель",
+        "tankLiters": 66
+      }
     },
     {
       "id": 548,
@@ -6716,7 +7654,12 @@
       ],
       "name": "Воен Верт",
       "year": 2000,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 549,
@@ -6728,7 +7671,13 @@
       ],
       "name": "LADA ОКА",
       "year": 1990,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1990,
+        "fuel": "А-92",
+        "tankLiters": 30
+      }
     },
     {
       "id": 550,
@@ -6740,7 +7689,13 @@
       ],
       "name": "LADA 2170",
       "year": 1996,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1996,
+        "fuel": "А-95",
+        "tankLiters": 43
+      }
     },
     {
       "id": 551,
@@ -6752,11 +7707,22 @@
       ],
       "name": "BMW E39",
       "year": 2001,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2001,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 552,
       "images": [
+        {
+          "src": "/wiki/cars/cards/552.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/552.webp",
           "variant": null
@@ -6764,7 +7730,12 @@
       ],
       "name": "Mercedes Unimog Рем.дорог",
       "year": 2022,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2022,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 553,
@@ -6776,7 +7747,12 @@
       ],
       "name": "Кукурузник",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 554,
@@ -6788,7 +7764,13 @@
       ],
       "name": "UAZ Patriot",
       "year": 2005,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 2005,
+        "fuel": "А-95",
+        "tankLiters": 72
+      }
     },
     {
       "id": 555,
@@ -6800,11 +7782,21 @@
       ],
       "name": "ZAZ 968М",
       "year": 1973,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1973,
+        "fuel": "А-92",
+        "tankLiters": 30
+      }
     },
     {
       "id": 556,
       "images": [
+        {
+          "src": "/wiki/cars/cards/556.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/556.webp",
           "variant": null
@@ -6812,11 +7804,20 @@
       ],
       "name": "Монстр",
       "year": 2000,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 557,
       "images": [
+        {
+          "src": "/wiki/cars/cards/557.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/557.webp",
           "variant": null
@@ -6824,7 +7825,12 @@
       ],
       "name": "Монстр",
       "year": 2000,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 558,
@@ -6836,7 +7842,13 @@
       ],
       "name": "BMW M4",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 60
+      }
     },
     {
       "id": 559,
@@ -6848,7 +7860,13 @@
       ],
       "name": "Toyota Supra",
       "year": 1986,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 1986,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 560,
@@ -6860,7 +7878,13 @@
       ],
       "name": "Subaru WRX Sti",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 60
+      }
     },
     {
       "id": 561,
@@ -6872,7 +7896,13 @@
       ],
       "name": "LADA 2115",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 43
+      }
     },
     {
       "id": 562,
@@ -6884,7 +7914,13 @@
       ],
       "name": "Nissan Skyline",
       "year": 2001,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 2001,
+        "fuel": "А-95",
+        "tankLiters": 65
+      }
     },
     {
       "id": 563,
@@ -6896,7 +7932,12 @@
       ],
       "name": "Спас верт",
       "year": 2000,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 564,
@@ -6908,7 +7949,12 @@
       ],
       "name": "RCtank",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 60
+      }
     },
     {
       "id": 565,
@@ -6920,11 +7966,21 @@
       ],
       "name": "LADA 2108",
       "year": 1991,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1991,
+        "fuel": "А-92",
+        "tankLiters": 43
+      }
     },
     {
       "id": 566,
       "images": [
+        {
+          "src": "/wiki/cars/cards/566.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/566.webp",
           "variant": null
@@ -6932,7 +7988,14 @@
       ],
       "name": "Daewoo Lanos",
       "year": 2008,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2008,
+        "fuel": "А-92",
+        "tankLiters": 48
+      }
     },
     {
       "id": 567,
@@ -6944,7 +8007,14 @@
       ],
       "name": "LADA 2106",
       "year": 2006,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2006,
+        "fuel": "А-92",
+        "tankLiters": 39
+      }
     },
     {
       "id": 568,
@@ -6956,11 +8026,20 @@
       ],
       "name": "Bandito",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 60
+      }
     },
     {
       "id": 569,
       "images": [
+        {
+          "src": "/wiki/cars/cards/569.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/569.webp",
           "variant": null
@@ -6968,7 +8047,12 @@
       ],
       "name": "Вагон",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 570,
@@ -6980,7 +8064,12 @@
       ],
       "name": "Вагон",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 571,
@@ -6992,11 +8081,19 @@
       ],
       "name": "Карт",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "Електро"
+      }
     },
     {
       "id": 572,
       "images": [
+        {
+          "src": "/wiki/cars/cards/572.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/572.webp",
           "variant": null
@@ -7004,7 +8101,12 @@
       ],
       "name": "онокосилка",
       "year": 2000,
-      "vehicleType": "construction"
+      "vehicleType": "construction",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 573,
@@ -7016,7 +8118,13 @@
       ],
       "name": "Mercedes G65 6x6",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 96
+      }
     },
     {
       "id": 574,
@@ -7028,11 +8136,20 @@
       ],
       "name": "Sweeper",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 575,
       "images": [
+        {
+          "src": "/wiki/cars/cards/575.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/575.webp",
           "variant": null
@@ -7040,7 +8157,12 @@
       ],
       "name": "Уборш улиц",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 60
+      }
     },
     {
       "id": 576,
@@ -7052,7 +8174,13 @@
       ],
       "name": "Moskvich АЗЛК-408",
       "year": 1964,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1964,
+        "fuel": "А-92",
+        "tankLiters": 46
+      }
     },
     {
       "id": 577,
@@ -7064,7 +8192,12 @@
       ],
       "name": "AT 400",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 578,
@@ -7076,7 +8209,12 @@
       ],
       "name": "Борт",
       "year": 2000,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 150
+      }
     },
     {
       "id": 579,
@@ -7088,7 +8226,12 @@
       ],
       "name": "Mercedes G65",
       "year": 2015,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "fuel": "А-95",
+        "tankLiters": 96
+      }
     },
     {
       "id": 580,
@@ -7100,7 +8243,12 @@
       ],
       "name": "Mercedes ZЗ-13 \"Чайка\"",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 60
+      }
     },
     {
       "id": 581,
@@ -7112,7 +8260,13 @@
       ],
       "name": "Suzuki Hayabusa",
       "year": 2000,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "year": 2000,
+        "fuel": "А-98",
+        "tankLiters": 150
+      }
     },
     {
       "id": 582,
@@ -7124,7 +8278,12 @@
       ],
       "name": "BMW R71",
       "year": 1941,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "year": 1941,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 583,
@@ -7136,7 +8295,12 @@
       ],
       "name": "Tug",
       "year": 2000,
-      "vehicleType": "boat"
+      "vehicleType": "boat",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 584,
@@ -7148,7 +8312,11 @@
       ],
       "name": "Цистерна",
       "year": 2000,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "year": 2000
+      }
     },
     {
       "id": 585,
@@ -7160,7 +8328,13 @@
       ],
       "name": "Mercedes W140",
       "year": 1964,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 1964,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 586,
@@ -7172,7 +8346,13 @@
       ],
       "name": "Harley Company Fat Boy",
       "year": 1990,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "year": 1990,
+        "fuel": "А-95",
+        "tankLiters": 150
+      }
     },
     {
       "id": 587,
@@ -7184,7 +8364,13 @@
       ],
       "name": "Audi Quattro",
       "year": 1991,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 1991,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 588,
@@ -7196,7 +8382,11 @@
       ],
       "name": "Кафе",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92"
+      }
     },
     {
       "id": 589,
@@ -7248,7 +8438,14 @@
       ],
       "name": "Volkswagen VW Golf GTI 7",
       "year": 2021,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2021,
+        "fuel": "А-95",
+        "tankLiters": 50
+      }
     },
     {
       "id": 590,
@@ -7260,7 +8457,12 @@
       ],
       "name": "Вагон",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 591,
@@ -7272,7 +8474,12 @@
       ],
       "name": "Прицеп",
       "year": 2000,
-      "vehicleType": "trailer"
+      "vehicleType": "trailer",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 592,
@@ -7284,7 +8491,12 @@
       ],
       "name": "Androm",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 593,
@@ -7296,7 +8508,12 @@
       ],
       "name": "Dodo",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 594,
@@ -7308,7 +8525,12 @@
       ],
       "name": "RCcam",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 595,
@@ -7320,7 +8542,13 @@
       ],
       "name": "LIAZ Launch",
       "year": 2000,
-      "vehicleType": "bus"
+      "vehicleType": "bus",
+      "vehicleSpecs": {
+        "dealerClass": "VIP водний",
+        "year": 2000,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 596,
@@ -7332,7 +8560,13 @@
       ],
       "name": "GAZ Мил",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 597,
@@ -7344,7 +8578,13 @@
       ],
       "name": "Toyota Camry",
       "year": 1998,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 1998,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 598,
@@ -7356,7 +8596,13 @@
       ],
       "name": "UAZ мил",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 599,
@@ -7368,7 +8614,13 @@
       ],
       "name": "UAZ ТАЗ мил",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 600,
@@ -7380,7 +8632,13 @@
       ],
       "name": "IG 2717",
       "year": 1997,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1997,
+        "fuel": "А-92",
+        "tankLiters": 64
+      }
     },
     {
       "id": 601,
@@ -7392,7 +8650,12 @@
       ],
       "name": "Bucephalus",
       "year": 2022,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2022,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 602,
@@ -7404,7 +8667,14 @@
       ],
       "name": "Lexus RC-F",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2019,
+        "fuel": "А-95",
+        "tankLiters": 66
+      }
     },
     {
       "id": 603,
@@ -7416,7 +8686,11 @@
       ],
       "name": "Dodge Charger",
       "year": 2006,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2006,
+        "fuel": "А-95"
+      }
     },
     {
       "id": 604,
@@ -7428,7 +8702,13 @@
       ],
       "name": "Porshe Panamera T.",
       "year": 2009,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "year": 2009,
+        "fuel": "А-98",
+        "tankLiters": 80
+      }
     },
     {
       "id": 605,
@@ -7440,7 +8720,14 @@
       ],
       "name": "Lamborghini Huracan",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2014,
+        "fuel": "А-98",
+        "tankLiters": 80
+      }
     },
     {
       "id": 606,
@@ -7452,7 +8739,12 @@
       ],
       "name": "Прицеп",
       "year": 2000,
-      "vehicleType": "trailer"
+      "vehicleType": "trailer",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 607,
@@ -7464,7 +8756,12 @@
       ],
       "name": "Прицеп",
       "year": 2000,
-      "vehicleType": "trailer"
+      "vehicleType": "trailer",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 608,
@@ -7476,7 +8773,12 @@
       ],
       "name": "Лестница",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 609,
@@ -7488,7 +8790,14 @@
       ],
       "name": "Авиа",
       "year": 2000,
-      "vehicleType": "airplane"
+      "vehicleType": "airplane",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 2,
+        "year": 2024,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 610,
@@ -7500,7 +8809,12 @@
       ],
       "name": "Плуг",
       "year": 2000,
-      "vehicleType": "construction"
+      "vehicleType": "construction",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 611,
@@ -7512,7 +8826,12 @@
       ],
       "name": "Прицеп уборщ",
       "year": 2000,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 612,
@@ -7524,7 +8843,14 @@
       ],
       "name": "BMW M5 E60",
       "year": 2003,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2003,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 613,
@@ -7536,7 +8862,14 @@
       ],
       "name": "LADA Urban",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 2,
+        "year": 2014,
+        "fuel": "А-92",
+        "tankLiters": 65
+      }
     },
     {
       "id": 614,
@@ -7548,7 +8881,14 @@
       ],
       "name": "BMW X6M E71",
       "year": 2008,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2008,
+        "fuel": "А-95",
+        "tankLiters": 85
+      }
     },
     {
       "id": 699,
@@ -7560,7 +8900,14 @@
       ],
       "name": "MINI WMini JCW GP",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2008,
+        "fuel": "А-95",
+        "tankLiters": 55
+      }
     },
     {
       "id": 793,
@@ -7572,7 +8919,14 @@
       ],
       "name": "Audi Q7",
       "year": 2010,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2010,
+        "fuel": "Дизель",
+        "tankLiters": 85
+      }
     },
     {
       "id": 794,
@@ -7584,7 +8938,14 @@
       ],
       "name": "BMW M2",
       "year": 2015,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2015,
+        "fuel": "А-98",
+        "tankLiters": 74
+      }
     },
     {
       "id": 795,
@@ -7596,7 +8957,14 @@
       ],
       "name": "Mercedes 4x4*2",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-95",
+        "tankLiters": 96
+      }
     },
     {
       "id": 796,
@@ -7608,7 +8976,14 @@
       ],
       "name": "Mercedes G-Clas",
       "year": 2016,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2016,
+        "fuel": "А-95",
+        "tankLiters": 75
+      }
     },
     {
       "id": 797,
@@ -7620,7 +8995,14 @@
       ],
       "name": "Ford Mustang GT 5.0",
       "year": 2015,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2015,
+        "fuel": "А-95",
+        "tankLiters": 58
+      }
     },
     {
       "id": 798,
@@ -7632,7 +9014,14 @@
       ],
       "name": "Mercedes W221 S",
       "year": 2005,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2005,
+        "fuel": "А-95",
+        "tankLiters": 90
+      }
     },
     {
       "id": 799,
@@ -7644,7 +9033,14 @@
       ],
       "name": "GAZ 31105 \"Волга\"",
       "year": 2004,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2004,
+        "fuel": "А-92",
+        "tankLiters": 70
+      }
     },
     {
       "id": 907,
@@ -7656,7 +9052,14 @@
       ],
       "name": "BMW X5 F15",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 85
+      }
     },
     {
       "id": 908,
@@ -7668,11 +9071,22 @@
       ],
       "name": "BMW X5M E70",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 85
+      }
     },
     {
       "id": 909,
       "images": [
+        {
+          "src": "/wiki/cars/cards/909.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/909.webp",
           "variant": null
@@ -7680,7 +9094,14 @@
       ],
       "name": "Hyundai Santa Fe",
       "year": 2010,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2010,
+        "fuel": "А-95",
+        "tankLiters": 71
+      }
     },
     {
       "id": 965,
@@ -7692,7 +9113,14 @@
       ],
       "name": "Mercedes Pul",
       "year": 2016,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2016,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 999,
@@ -7704,7 +9132,14 @@
       ],
       "name": "Lamborghini Urus",
       "year": 2017,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2017,
+        "fuel": "А-98",
+        "tankLiters": 85
+      }
     },
     {
       "id": 1326,
@@ -7716,7 +9151,25 @@
       ],
       "name": "Mercedes ML63 AMG W164",
       "year": 2011,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2011,
+        "fuel": "А-95",
+        "tankLiters": 95
+      }
+    },
+    {
+      "id": 1599,
+      "images": [
+        {
+          "src": "/wiki/cars/cards/1599.webp",
+          "variant": null
+        }
+      ],
+      "vehicleType": "car",
+      "name": null
     },
     {
       "id": 15065,
@@ -7728,7 +9181,13 @@
       ],
       "name": "Toyota Chaser",
       "year": 2001,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15066,
@@ -7740,7 +9199,14 @@
       ],
       "name": "Volkswagen Touareg",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2002,
+        "fuel": "Дизель",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15067,
@@ -7752,7 +9218,14 @@
       ],
       "name": "BMW E38 740",
       "year": 1994,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 1994,
+        "fuel": "А-95",
+        "tankLiters": 85
+      }
     },
     {
       "id": 15068,
@@ -7764,7 +9237,14 @@
       ],
       "name": "Toyota Mark II 90",
       "year": 1990,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 1990,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15069,
@@ -7776,7 +9256,14 @@
       ],
       "name": "Toyota Camry V50",
       "year": 2011,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2011,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15070,
@@ -7788,7 +9275,14 @@
       ],
       "name": "UAZ Буханка",
       "year": 1958,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 1958,
+        "fuel": "А-92",
+        "tankLiters": 85
+      }
     },
     {
       "id": 15071,
@@ -7800,7 +9294,14 @@
       ],
       "name": "Lexus LX570",
       "year": 2010,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2010,
+        "fuel": "А-95",
+        "tankLiters": 93
+      }
     },
     {
       "id": 15072,
@@ -7812,7 +9313,14 @@
       ],
       "name": "Lexus IS200",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2003,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15073,
@@ -7824,7 +9332,14 @@
       ],
       "name": "BMW 740 F02",
       "year": 2008,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2008,
+        "fuel": "А-95",
+        "tankLiters": 82
+      }
     },
     {
       "id": 15074,
@@ -7836,7 +9351,14 @@
       ],
       "name": "LADA 2114",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2013,
+        "fuel": "А-92",
+        "tankLiters": 43
+      }
     },
     {
       "id": 15075,
@@ -7848,7 +9370,14 @@
       ],
       "name": "Jeep Grand Cherokee",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-95",
+        "tankLiters": 87
+      }
     },
     {
       "id": 15076,
@@ -7860,11 +9389,22 @@
       ],
       "name": "Cadilac Escalade",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 117
+      }
     },
     {
       "id": 15077,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15077.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15077.webp",
           "variant": null
@@ -7872,7 +9412,14 @@
       ],
       "name": "Honda Accord",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2002,
+        "fuel": "А-95",
+        "tankLiters": 65
+      }
     },
     {
       "id": 15078,
@@ -7884,7 +9431,14 @@
       ],
       "name": "LADA 2110",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2002,
+        "fuel": "А-92",
+        "tankLiters": 43
+      }
     },
     {
       "id": 15079,
@@ -7896,7 +9450,14 @@
       ],
       "name": "LADA 2104",
       "year": 1984,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 1984,
+        "fuel": "А-92",
+        "tankLiters": 45
+      }
     },
     {
       "id": 15080,
@@ -7908,7 +9469,14 @@
       ],
       "name": "LADA 2105",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 39
+      }
     },
     {
       "id": 15081,
@@ -7920,7 +9488,14 @@
       ],
       "name": "Volkswagen Scirocco",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 2002,
+        "fuel": "А-95",
+        "tankLiters": 55
+      }
     },
     {
       "id": 15082,
@@ -7932,7 +9507,14 @@
       ],
       "name": "Mercedes 560 SE",
       "year": 1991,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 1991,
+        "fuel": "А-92",
+        "tankLiters": 85
+      }
     },
     {
       "id": 15083,
@@ -7944,7 +9526,14 @@
       ],
       "name": "GAZ 66 \"ШИШИГА\"",
       "year": 1965,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 4,
+        "year": 1965,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15084,
@@ -7956,7 +9545,14 @@
       ],
       "name": "Alfa Romeo 155",
       "year": 1998,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 1998,
+        "fuel": "А-92",
+        "tankLiters": 63
+      }
     },
     {
       "id": 15085,
@@ -7968,7 +9564,14 @@
       ],
       "name": "Bugatti Chiron",
       "year": 2016,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2016,
+        "fuel": "А-98",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15086,
@@ -7980,7 +9583,14 @@
       ],
       "name": "Lexus IS F",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 64
+      }
     },
     {
       "id": 15087,
@@ -7992,11 +9602,22 @@
       ],
       "name": "Mazda 3 MPS",
       "year": 2006,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2006,
+        "fuel": "А-95",
+        "tankLiters": 51
+      }
     },
     {
       "id": 15088,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15088.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15088.webp",
           "variant": null
@@ -8004,7 +9625,14 @@
       ],
       "name": "Mazda MX-5",
       "year": 1998,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 1998,
+        "fuel": "А-95",
+        "tankLiters": 58
+      }
     },
     {
       "id": 15089,
@@ -8016,7 +9644,14 @@
       ],
       "name": "Audi RS7",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15090,
@@ -8028,7 +9663,14 @@
       ],
       "name": "Nissan Silvia S15",
       "year": 2001,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 2001,
+        "fuel": "А-95",
+        "tankLiters": 65
+      }
     },
     {
       "id": 15091,
@@ -8040,7 +9682,13 @@
       ],
       "name": "Mercedes 300SL",
       "year": 1954,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 1954,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15092,
@@ -8052,7 +9700,14 @@
       ],
       "name": "Volvo XC90",
       "year": 2006,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2006,
+        "fuel": "А-95",
+        "tankLiters": 71
+      }
     },
     {
       "id": 15093,
@@ -8064,7 +9719,14 @@
       ],
       "name": "Mercedes W124 E",
       "year": 1996,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 1996,
+        "fuel": "А-92",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15094,
@@ -8076,7 +9738,14 @@
       ],
       "name": "BMW X6M F16",
       "year": 2008,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2008,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15095,
@@ -8088,11 +9757,22 @@
       ],
       "name": "Mercedes Actros",
       "year": 2003,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 4,
+        "year": 2003,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15096,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15096.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15096.webp",
           "variant": null
@@ -8100,11 +9780,22 @@
       ],
       "name": "Volvo FM12",
       "year": 2000,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 4,
+        "year": 2000,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15097,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15097.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15097.webp",
           "variant": null
@@ -8112,7 +9803,14 @@
       ],
       "name": "Daf XF 105",
       "year": 2010,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 2,
+        "year": 2010,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15098,
@@ -8124,11 +9822,22 @@
       ],
       "name": "KAMAZ 54115",
       "year": 1996,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 4,
+        "year": 1996,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15099,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15099.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15099.webp",
           "variant": null
@@ -8136,7 +9845,13 @@
       ],
       "name": "Maz",
       "year": 1989,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 1989,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15100,
@@ -8148,11 +9863,22 @@
       ],
       "name": "Scania R700",
       "year": 2000,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 4,
+        "year": 2000,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15101,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15101.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15101.webp",
           "variant": null
@@ -8160,7 +9886,14 @@
       ],
       "name": "ZIL 130",
       "year": 1966,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 4,
+        "year": 1966,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15102,
@@ -8172,11 +9905,22 @@
       ],
       "name": "Man TGS",
       "year": 2007,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 4,
+        "year": 2007,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15103,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15103.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15103.webp",
           "variant": null
@@ -8184,7 +9928,14 @@
       ],
       "name": "ZIL 131",
       "year": 1966,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 4,
+        "year": 1966,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15104,
@@ -8196,7 +9947,12 @@
       ],
       "name": "Tesla CyberTrack",
       "year": 2021,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2021,
+        "fuel": "Електро"
+      }
     },
     {
       "id": 15105,
@@ -8208,11 +9964,22 @@
       ],
       "name": "BMW M1",
       "year": 2010,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2010,
+        "fuel": "А-92",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15106,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15106.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15106.webp",
           "variant": null
@@ -8220,7 +9987,13 @@
       ],
       "name": "BMW Z4 M40 2019",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2018,
+        "fuel": "А-95",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15107,
@@ -8232,11 +10005,22 @@
       ],
       "name": "BMW M5 F90",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2019,
+        "fuel": "А-95",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15108,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15108.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15108.webp",
           "variant": null
@@ -8244,7 +10028,14 @@
       ],
       "name": "Maserati Levante 201",
       "year": 2011,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2011,
+        "fuel": "А-95",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15109,
@@ -8256,7 +10047,12 @@
       ],
       "name": "BMW I8 Roadster",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2013
+      }
     },
     {
       "id": 15110,
@@ -8268,7 +10064,12 @@
       ],
       "name": "Tesla CyberTrack Coca cola",
       "year": 2021,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2021,
+        "fuel": "Електро"
+      }
     },
     {
       "id": 15113,
@@ -8280,7 +10081,14 @@
       ],
       "name": "Chevrolet Corvette Z",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2019,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15114,
@@ -8292,11 +10100,22 @@
       ],
       "name": "Mercedes GT63S",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2019,
+        "fuel": "А-98",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15115,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15115.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15115.webp",
           "variant": null
@@ -8304,7 +10123,14 @@
       ],
       "name": "Jeep Grand Cherokee",
       "year": 2017,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2017,
+        "fuel": "А-92",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15116,
@@ -8316,7 +10142,14 @@
       ],
       "name": "McLaren P1",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2013,
+        "fuel": "А-98",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15117,
@@ -8328,7 +10161,13 @@
       ],
       "name": "UAZ Инкассация",
       "year": 2008,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2008,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15118,
@@ -8340,7 +10179,14 @@
       ],
       "name": "Toyota Prado 2016",
       "year": 2016,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2016,
+        "fuel": "Дизель",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15119,
@@ -8352,7 +10198,14 @@
       ],
       "name": "UAZ Хантер",
       "year": 2003,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2003,
+        "fuel": "А-92",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15120,
@@ -8364,7 +10217,14 @@
       ],
       "name": "Mercedes E63",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15121,
@@ -8376,7 +10236,14 @@
       ],
       "name": "LADA Vesta",
       "year": 2015,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2015,
+        "fuel": "А-95",
+        "tankLiters": 55
+      }
     },
     {
       "id": 15124,
@@ -8388,7 +10255,14 @@
       ],
       "name": "GAZ 3102",
       "year": 1982,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 1982,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15125,
@@ -8400,7 +10274,14 @@
       ],
       "name": "Mitsubishi Lancer X",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2018,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15126,
@@ -8412,7 +10293,13 @@
       ],
       "name": "Tesla X",
       "year": 2015,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2015,
+        "fuel": "Електро"
+      }
     },
     {
       "id": 15127,
@@ -8424,7 +10311,14 @@
       ],
       "name": "BMW 1000R",
       "year": 2020,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2020,
+        "fuel": "А-98",
+        "tankLiters": 30
+      }
     },
     {
       "id": 15128,
@@ -8436,7 +10330,14 @@
       ],
       "name": "Toyota Camry 40",
       "year": 2006,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2006,
+        "fuel": "А-95",
+        "tankLiters": 75
+      }
     },
     {
       "id": 15129,
@@ -8448,7 +10349,14 @@
       ],
       "name": "KTM",
       "year": 2020,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2020,
+        "fuel": "А-95",
+        "tankLiters": 30
+      }
     },
     {
       "id": 15130,
@@ -8460,7 +10368,14 @@
       ],
       "name": "Motocross CrossTBI",
       "year": 2017,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2017,
+        "fuel": "А-95",
+        "tankLiters": 30
+      }
     },
     {
       "id": 15131,
@@ -8472,7 +10387,14 @@
       ],
       "name": "Subaru Impreza WRX",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 75
+      }
     },
     {
       "id": 15132,
@@ -8484,11 +10406,22 @@
       ],
       "name": "Ducati Diavel",
       "year": 2011,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2011,
+        "fuel": "А-95",
+        "tankLiters": 35
+      }
     },
     {
       "id": 15133,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15133.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15133.webp",
           "variant": null
@@ -8496,7 +10429,14 @@
       ],
       "name": "IG 5",
       "year": 2007,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2007,
+        "fuel": "А-92",
+        "tankLiters": 30
+      }
     },
     {
       "id": 15134,
@@ -8508,11 +10448,22 @@
       ],
       "name": "Kawasaki Ninja H2R",
       "year": 2014,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 30
+      }
     },
     {
       "id": 15135,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15135.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15135-angled.webp",
           "variant": null
@@ -8520,7 +10471,14 @@
       ],
       "name": "Motocross",
       "year": 2009,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2009,
+        "fuel": "А-92",
+        "tankLiters": 30
+      }
     },
     {
       "id": 15136,
@@ -8532,7 +10490,14 @@
       ],
       "name": "Suzuki Hayabusa",
       "year": 2008,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2008,
+        "fuel": "А-95",
+        "tankLiters": 35
+      }
     },
     {
       "id": 15137,
@@ -8544,7 +10509,32 @@
       ],
       "name": "W Company Fenyr SuperSport",
       "year": 2015,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2015,
+        "fuel": "А-98",
+        "tankLiters": 70
+      }
+    },
+    {
+      "id": 15138,
+      "images": [
+        {
+          "src": "/wiki/cars/cards/15138.webp",
+          "variant": null
+        }
+      ],
+      "vehicleType": "motorcycle",
+      "name": "BMW S 1000 R",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2021,
+        "fuel": "А-95",
+        "tankLiters": 30
+      }
     },
     {
       "id": 15139,
@@ -8556,7 +10546,14 @@
       ],
       "name": "Harley Company RSR",
       "year": 2015,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2015,
+        "fuel": "А-95",
+        "tankLiters": 35
+      }
     },
     {
       "id": 15140,
@@ -8568,7 +10565,14 @@
       ],
       "name": "Mercedes C63 W204 FL",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 66
+      }
     },
     {
       "id": 15141,
@@ -8580,7 +10584,14 @@
       ],
       "name": "Mercedes CLS63",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2018,
+        "fuel": "А-95",
+        "tankLiters": 66
+      }
     },
     {
       "id": 15142,
@@ -8592,7 +10603,14 @@
       ],
       "name": "Mercedes E63 20",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2000,
+        "fuel": "А-95",
+        "tankLiters": 95
+      }
     },
     {
       "id": 15143,
@@ -8604,7 +10622,13 @@
       ],
       "name": "Mercedes E63 DPS",
       "year": 2019,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2019,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15144,
@@ -8616,7 +10640,14 @@
       ],
       "name": "Audi S3",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15145,
@@ -8628,7 +10659,14 @@
       ],
       "name": "LADA 21099",
       "year": 2001,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2001,
+        "fuel": "А-92",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15146,
@@ -8640,7 +10678,14 @@
       ],
       "name": "RollsRoyce CULLINAN",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2018,
+        "fuel": "А-98",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15147,
@@ -8652,7 +10697,14 @@
       ],
       "name": "Mercedes X-Class",
       "year": 2017,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2017,
+        "fuel": "Дизель",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15148,
@@ -8664,7 +10716,14 @@
       ],
       "name": "Land Rover Range Rover Velar",
       "year": 2017,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2017,
+        "fuel": "А-95",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15149,
@@ -8676,7 +10735,14 @@
       ],
       "name": "Audi RS6 C5",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 75
+      }
     },
     {
       "id": 15150,
@@ -8688,7 +10754,14 @@
       ],
       "name": "LADA 2112 купе",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 2,
+        "year": 2002,
+        "fuel": "А-92",
+        "tankLiters": 40
+      }
     },
     {
       "id": 15151,
@@ -8700,7 +10773,14 @@
       ],
       "name": "LADA 2112",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2002,
+        "fuel": "А-92",
+        "tankLiters": 40
+      }
     },
     {
       "id": 15152,
@@ -8712,7 +10792,14 @@
       ],
       "name": "Volvo v40",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 50
+      }
     },
     {
       "id": 15153,
@@ -8724,7 +10811,14 @@
       ],
       "name": "BMW X7",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2018,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15155,
@@ -8736,7 +10830,14 @@
       ],
       "name": "Mercedes W124 Coupe AMG",
       "year": 1995,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 1995,
+        "fuel": "А-95",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15156,
@@ -8748,7 +10849,14 @@
       ],
       "name": "Bentley Turbo R",
       "year": 1998,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 1998,
+        "fuel": "А-92",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15157,
@@ -8760,7 +10868,14 @@
       ],
       "name": "Toyota Camry V70",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2019,
+        "fuel": "А-95",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15158,
@@ -8772,7 +10887,14 @@
       ],
       "name": "BMW M5 F90 LCI",
       "year": 2021,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2011,
+        "fuel": "А-98",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15159,
@@ -8784,7 +10906,14 @@
       ],
       "name": "Acura NSX",
       "year": 2016,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2016,
+        "fuel": "А-98",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15160,
@@ -8796,7 +10925,13 @@
       ],
       "name": "Mercedes SLR MacFarlaneMcLare",
       "year": 2003,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2003,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15161,
@@ -8808,7 +10943,13 @@
       ],
       "name": "BMW 850CSI",
       "year": 1996,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 1996,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15162,
@@ -8820,7 +10961,14 @@
       ],
       "name": "Toyota Mark II 100",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2000,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15163,
@@ -8832,7 +10980,14 @@
       ],
       "name": "Honda S2000",
       "year": 2004,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 2004,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15164,
@@ -8844,7 +10999,14 @@
       ],
       "name": "BMW M8 F92",
       "year": 2021,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2021,
+        "fuel": "А-98",
+        "tankLiters": 68
+      }
     },
     {
       "id": 15165,
@@ -8856,11 +11018,22 @@
       ],
       "name": "BMW M4 G82",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15166,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15166.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15166.webp",
           "variant": null
@@ -8868,7 +11041,14 @@
       ],
       "name": "Mercedes S63 AMG",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2018,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15167,
@@ -8880,7 +11060,14 @@
       ],
       "name": "Mercedes S500",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2018,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15168,
@@ -8892,7 +11079,14 @@
       ],
       "name": "BMW 325i E36",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 2000,
+        "fuel": "А-95",
+        "tankLiters": 65
+      }
     },
     {
       "id": 15169,
@@ -8904,7 +11098,14 @@
       ],
       "name": "Chevrolet Corvette C8",
       "year": 2020,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2020,
+        "fuel": "А-98",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15170,
@@ -8916,7 +11117,14 @@
       ],
       "name": "Ferrari F40",
       "year": 1990,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 1990,
+        "fuel": "А-98",
+        "tankLiters": 120
+      }
     },
     {
       "id": 15171,
@@ -8928,7 +11136,13 @@
       ],
       "name": "Honda Civic Type-R FK8",
       "year": 2007,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "year": 2007,
+        "fuel": "А-95",
+        "tankLiters": 50
+      }
     },
     {
       "id": 15172,
@@ -8940,7 +11154,14 @@
       ],
       "name": "Lexus LFA",
       "year": 2012,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2012,
+        "fuel": "А-98",
+        "tankLiters": 73
+      }
     },
     {
       "id": 15173,
@@ -8952,7 +11173,14 @@
       ],
       "name": "Porshe 911 992",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2018,
+        "fuel": "А-98",
+        "tankLiters": 67
+      }
     },
     {
       "id": 15174,
@@ -8964,7 +11192,12 @@
       ],
       "name": "Shelby Cobra 427",
       "year": 1965,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 1965,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15175,
@@ -8976,7 +11209,13 @@
       ],
       "name": "BMW M5 F90 CS",
       "year": 2021,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2021,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15176,
@@ -8988,7 +11227,13 @@
       ],
       "name": "Mercedes SLS AMG",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15177,
@@ -9000,11 +11245,21 @@
       ],
       "name": "Hummer H1",
       "year": 1995,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 1995,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15178,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15178.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15178.webp",
           "variant": null
@@ -9012,7 +11267,14 @@
       ],
       "name": "Mercedes SL65 AMG",
       "year": 2010,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2010,
+        "fuel": "А-95",
+        "tankLiters": 75
+      }
     },
     {
       "id": 15179,
@@ -9024,7 +11286,13 @@
       ],
       "name": "Bentley 8-Liter",
       "year": 1931,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 1931,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15180,
@@ -9036,7 +11304,14 @@
       ],
       "name": "BMW M3 E46",
       "year": 2006,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2006,
+        "fuel": "А-95",
+        "tankLiters": 63
+      }
     },
     {
       "id": 15181,
@@ -9048,7 +11323,14 @@
       ],
       "name": "BMW M1 E82",
       "year": 2012,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 2012,
+        "fuel": "А-95",
+        "tankLiters": 53
+      }
     },
     {
       "id": 15182,
@@ -9060,11 +11342,21 @@
       ],
       "name": "Ferrari LaPotenza",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15183,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15183.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15183.webp",
           "variant": null
@@ -9072,7 +11364,14 @@
       ],
       "name": "Volkswagen Golf 5 GTI",
       "year": 2004,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 2004,
+        "fuel": "А-95",
+        "tankLiters": 50
+      }
     },
     {
       "id": 15184,
@@ -9084,7 +11383,14 @@
       ],
       "name": "Toyota Hachiroku AE86",
       "year": 1983,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 1983,
+        "fuel": "А-92",
+        "tankLiters": 50
+      }
     },
     {
       "id": 15185,
@@ -9096,11 +11402,22 @@
       ],
       "name": "SKODA Octavia VRS",
       "year": 2017,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2017,
+        "fuel": "А-95",
+        "tankLiters": 50
+      }
     },
     {
       "id": 15186,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15186.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15186.webp",
           "variant": null
@@ -9108,7 +11425,13 @@
       ],
       "name": "SKODA Octavia DPS",
       "year": 2017,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2017,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15187,
@@ -9120,7 +11443,14 @@
       ],
       "name": "Ferrari 599XX",
       "year": 2010,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2010,
+        "fuel": "А-98",
+        "tankLiters": 105
+      }
     },
     {
       "id": 15188,
@@ -9132,7 +11462,14 @@
       ],
       "name": "BMW X6M F96",
       "year": 2021,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2021,
+        "fuel": "А-98",
+        "tankLiters": 85
+      }
     },
     {
       "id": 15189,
@@ -9144,7 +11481,13 @@
       ],
       "name": "Dodge Ram SRT Viper",
       "year": 2006,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2006,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15190,
@@ -9156,7 +11499,13 @@
       ],
       "name": "Mercedes 280SL",
       "year": 1969,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 1969,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15191,
@@ -9168,7 +11517,14 @@
       ],
       "name": "Nissan 370Z",
       "year": 2017,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 2017,
+        "fuel": "А-95",
+        "tankLiters": 72
+      }
     },
     {
       "id": 15192,
@@ -9180,7 +11536,28 @@
       ],
       "name": "Porshe Taycan Turbo S",
       "year": 2021,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2021,
+        "fuel": "Електро"
+      }
+    },
+    {
+      "id": 15194,
+      "images": [
+        {
+          "src": "/wiki/cars/cards/15194.webp",
+          "variant": null
+        }
+      ],
+      "vehicleType": "construction",
+      "name": "Автовишка",
+      "vehicleSpecs": {
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15195,
@@ -9192,7 +11569,13 @@
       ],
       "name": "Toyota Camry V70",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2019,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15196,
@@ -9204,11 +11587,20 @@
       ],
       "name": "Ford Focus 3",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15197,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15197.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15197.webp",
           "variant": null
@@ -9216,11 +11608,20 @@
       ],
       "name": "Volkswagen Golf",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15198,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15198.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15198.webp",
           "variant": null
@@ -9228,7 +11629,12 @@
       ],
       "name": "KIA Rio",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2000,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15199,
@@ -9240,11 +11646,21 @@
       ],
       "name": "Mazda 3 MPS",
       "year": 2006,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2006,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15200,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15200.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15200.webp",
           "variant": null
@@ -9252,11 +11668,21 @@
       ],
       "name": "SKODA Octavia VRS",
       "year": 2017,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2017,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15201,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15201.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15201.webp",
           "variant": null
@@ -9264,11 +11690,20 @@
       ],
       "name": "Renalut Logan",
       "year": 2004,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 2004,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15202,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15202.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15202.webp",
           "variant": null
@@ -9276,7 +11711,13 @@
       ],
       "name": "Volvo XC90",
       "year": 2006,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2006,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15203,
@@ -9288,7 +11729,14 @@
       ],
       "name": "Alfa Romeo Gulia",
       "year": 2015,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2015,
+        "fuel": "А-95",
+        "tankLiters": 58
+      }
     },
     {
       "id": 15204,
@@ -9300,11 +11748,22 @@
       ],
       "name": "Audi RS7 C8",
       "year": 2020,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2020,
+        "fuel": "А-95",
+        "tankLiters": 74
+      }
     },
     {
       "id": 15205,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15205.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15205.webp",
           "variant": null
@@ -9312,7 +11771,14 @@
       ],
       "name": "Austin Seven 24",
       "year": 1924,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 1924,
+        "fuel": "А-92",
+        "tankLiters": 40
+      }
     },
     {
       "id": 15206,
@@ -9324,7 +11790,14 @@
       ],
       "name": "BMW M635CSI E24 1986",
       "year": 1986,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 1986,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15207,
@@ -9336,7 +11809,14 @@
       ],
       "name": "BMW M5 E28",
       "year": 1986,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 1986,
+        "fuel": "А-92",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15208,
@@ -9348,7 +11828,13 @@
       ],
       "name": "LADA Инвалидка 2.0",
       "year": 1970,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 1970,
+        "fuel": "А-92",
+        "tankLiters": 30
+      }
     },
     {
       "id": 15209,
@@ -9360,7 +11846,14 @@
       ],
       "name": "BMW M3 E92",
       "year": 2010,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 2010,
+        "fuel": "А-95",
+        "tankLiters": 63
+      }
     },
     {
       "id": 15210,
@@ -9372,7 +11865,14 @@
       ],
       "name": "BMW M5 F10",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15211,
@@ -9384,7 +11884,14 @@
       ],
       "name": "BMW M6",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15212,
@@ -9396,7 +11903,14 @@
       ],
       "name": "BMW Z8 E52",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2002,
+        "fuel": "А-95",
+        "tankLiters": 73
+      }
     },
     {
       "id": 15213,
@@ -9408,7 +11922,14 @@
       ],
       "name": "Chevrolet Camaro",
       "year": 2017,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2017,
+        "fuel": "А-95",
+        "tankLiters": 72
+      }
     },
     {
       "id": 15214,
@@ -9420,7 +11941,14 @@
       ],
       "name": "Chevrolet Suburban",
       "year": 2003,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2003,
+        "fuel": "А-92",
+        "tankLiters": 123
+      }
     },
     {
       "id": 15215,
@@ -9432,7 +11960,14 @@
       ],
       "name": "Citroen DS 23",
       "year": 1976,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 1976,
+        "fuel": "А-92",
+        "tankLiters": 65
+      }
     },
     {
       "id": 15216,
@@ -9444,7 +11979,13 @@
       ],
       "name": "DMC",
       "year": 1982,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 1982,
+        "fuel": "А-95",
+        "tankLiters": 51
+      }
     },
     {
       "id": 15217,
@@ -9456,7 +11997,14 @@
       ],
       "name": "Dodge Charger SRT HellCat",
       "year": 2017,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2017,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15218,
@@ -9468,7 +12016,14 @@
       ],
       "name": "Ford VelociRaptor 6x6",
       "year": 2018,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2018,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15219,
@@ -9480,7 +12035,14 @@
       ],
       "name": "Ford Mustang Shelby",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 65
+      }
     },
     {
       "id": 15220,
@@ -9492,7 +12054,14 @@
       ],
       "name": "Infinity Q50",
       "year": 2021,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2021,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15221,
@@ -9504,7 +12073,14 @@
       ],
       "name": "Jeep Rubicon",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2019,
+        "fuel": "А-95",
+        "tankLiters": 66
+      }
     },
     {
       "id": 15222,
@@ -9516,7 +12092,14 @@
       ],
       "name": "Koenigsegg Jesko",
       "year": 2020,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2020,
+        "fuel": "А-98",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15223,
@@ -9528,7 +12111,13 @@
       ],
       "name": "Lamborghini Aventador J",
       "year": 2016,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2016,
+        "fuel": "А-95",
+        "tankLiters": 95
+      }
     },
     {
       "id": 15224,
@@ -9540,7 +12129,14 @@
       ],
       "name": "Lamborghini Aventador SVJ",
       "year": 2016,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2016,
+        "fuel": "А-98",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15225,
@@ -9552,7 +12148,14 @@
       ],
       "name": "Lamborghini Countach",
       "year": 1991,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 1996,
+        "fuel": "А-95",
+        "tankLiters": 85
+      }
     },
     {
       "id": 15226,
@@ -9564,7 +12167,14 @@
       ],
       "name": "Land Rover Defender",
       "year": 2020,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2020,
+        "fuel": "А-95",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15227,
@@ -9576,7 +12186,14 @@
       ],
       "name": "McLaren Senna",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2019,
+        "fuel": "А-98",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15228,
@@ -9588,7 +12205,14 @@
       ],
       "name": "Mercedes AMG GTR",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 65
+      }
     },
     {
       "id": 15229,
@@ -9600,7 +12224,13 @@
       ],
       "name": "Mercedes CLK-GTR",
       "year": 1999,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 1999,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15230,
@@ -9612,7 +12242,14 @@
       ],
       "name": "Porshe 918 Spyder",
       "year": 2015,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2015,
+        "fuel": "А-98",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15231,
@@ -9624,7 +12261,14 @@
       ],
       "name": "Mercedes W221 S320d",
       "year": 2005,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2005,
+        "fuel": "А-95",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15232,
@@ -9636,7 +12280,14 @@
       ],
       "name": "Mercedes Unimog U502",
       "year": 2013,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 2,
+        "year": 2013,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15233,
@@ -9648,11 +12299,21 @@
       ],
       "name": "Napier Railton",
       "year": 1933,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 1,
+        "year": 1933,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15234,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15234.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15234.webp",
           "variant": null
@@ -9660,7 +12321,14 @@
       ],
       "name": "Subaru Impreza WRX P",
       "year": 2005,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2005,
+        "fuel": "А-95",
+        "tankLiters": 55
+      }
     },
     {
       "id": 15235,
@@ -9672,7 +12340,14 @@
       ],
       "name": "Noble M600",
       "year": 2010,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2010,
+        "fuel": "А-98",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15236,
@@ -9684,7 +12359,14 @@
       ],
       "name": "Pagani Huayra",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2013,
+        "fuel": "А-98",
+        "tankLiters": 85
+      }
     },
     {
       "id": 15237,
@@ -9696,7 +12378,14 @@
       ],
       "name": "Porshe 911 Turbo 1975",
       "year": 1975,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 1975,
+        "fuel": "А-95",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15238,
@@ -9708,7 +12397,13 @@
       ],
       "name": "Quadra V-Tech",
       "year": 2008,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2008,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15239,
@@ -9720,7 +12415,13 @@
       ],
       "name": "Sherp",
       "year": 2012,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2012,
+        "fuel": "А-92",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15240,
@@ -9732,7 +12433,14 @@
       ],
       "name": "Toyota LC 100",
       "year": 2007,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2007,
+        "fuel": "А-95",
+        "tankLiters": 96
+      }
     },
     {
       "id": 15242,
@@ -9744,11 +12452,21 @@
       ],
       "name": "ZIL мойщик улиц",
       "year": 1962,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 1962,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15243,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15243.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15243.webp",
           "variant": null
@@ -9756,11 +12474,22 @@
       ],
       "name": "Lagoon",
       "year": 2022,
-      "vehicleType": "yacht"
+      "vehicleType": "yacht",
+      "vehicleSpecs": {
+        "dealerClass": "VIP водний",
+        "seats": 1,
+        "year": 2022,
+        "fuel": "Дизель",
+        "tankLiters": 300
+      }
     },
     {
       "id": 15244,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15244.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15244.webp",
           "variant": null
@@ -9768,7 +12497,14 @@
       ],
       "name": "Marina",
       "year": 2022,
-      "vehicleType": "yacht"
+      "vehicleType": "yacht",
+      "vehicleSpecs": {
+        "dealerClass": "VIP водний",
+        "seats": 1,
+        "year": 2022,
+        "fuel": "Дизель",
+        "tankLiters": 300
+      }
     },
     {
       "id": 15245,
@@ -9780,7 +12516,14 @@
       ],
       "name": "Мотоблок",
       "year": 2022,
-      "vehicleType": "construction"
+      "vehicleType": "construction",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 1,
+        "year": 2022,
+        "fuel": "А-92",
+        "tankLiters": 20
+      }
     },
     {
       "id": 15246,
@@ -9792,7 +12535,14 @@
       ],
       "name": "Audi RS4 Avant",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 58
+      }
     },
     {
       "id": 15247,
@@ -9804,7 +12554,14 @@
       ],
       "name": "Audi RS5 2018",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2018,
+        "fuel": "А-95",
+        "tankLiters": 58
+      }
     },
     {
       "id": 15248,
@@ -9816,7 +12573,14 @@
       ],
       "name": "Audi Q8",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 85
+      }
     },
     {
       "id": 15249,
@@ -9828,7 +12592,14 @@
       ],
       "name": "BMW X7 Facelift",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 85
+      }
     },
     {
       "id": 15250,
@@ -9840,7 +12611,29 @@
       ],
       "name": "Bugatti Divo",
       "year": 2020,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2020,
+        "fuel": "А-98",
+        "tankLiters": 100
+      }
+    },
+    {
+      "id": 15251,
+      "images": [
+        {
+          "src": "/wiki/cars/cards/15251.webp",
+          "variant": null
+        }
+      ],
+      "vehicleType": "helicopter",
+      "name": "Медичний гелікоптер",
+      "vehicleSpecs": {
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15252,
@@ -9852,11 +12645,22 @@
       ],
       "name": "Ferrari SF90",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2022,
+        "fuel": "А-98",
+        "tankLiters": 68
+      }
     },
     {
       "id": 15253,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15253.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15253.webp",
           "variant": null
@@ -9864,7 +12668,13 @@
       ],
       "name": "Dodge Charger F7",
       "year": 1969,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 1969,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15254,
@@ -9876,11 +12686,21 @@
       ],
       "name": "Mazda Mazda RX-7 F1",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2002,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15255,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15255.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15255.webp",
           "variant": null
@@ -9888,7 +12708,13 @@
       ],
       "name": "Mazda RX-7 F3",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2002,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15256,
@@ -9900,7 +12726,13 @@
       ],
       "name": "Mitsubishi Lancer Evo F3",
       "year": 2006,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2006,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15257,
@@ -9912,7 +12744,13 @@
       ],
       "name": "Nissan Skyline GTR F2",
       "year": 2002,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2002,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15258,
@@ -9924,7 +12762,13 @@
       ],
       "name": "Toyota Supra F1",
       "year": 2001,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2001,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15259,
@@ -9936,7 +12780,14 @@
       ],
       "name": "Ford GT",
       "year": 2005,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2005,
+        "fuel": "А-95",
+        "tankLiters": 65
+      }
     },
     {
       "id": 15260,
@@ -9948,7 +12799,13 @@
       ],
       "name": "Ford Transit TK",
       "year": 2010,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2010,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15261,
@@ -9960,7 +12817,14 @@
       ],
       "name": "Lamborghini Centenario",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2018,
+        "fuel": "А-98",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15262,
@@ -9972,7 +12836,14 @@
       ],
       "name": "Land Rover Series I",
       "year": 1996,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 1996,
+        "fuel": "Дизель",
+        "tankLiters": 82
+      }
     },
     {
       "id": 15263,
@@ -9984,7 +12855,14 @@
       ],
       "name": "McLaren 765LT",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2022,
+        "fuel": "А-98",
+        "tankLiters": 72
+      }
     },
     {
       "id": 15264,
@@ -9996,7 +12874,14 @@
       ],
       "name": "Mercedes C63 Coupe BE",
       "year": 2013,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2013,
+        "fuel": "А-95",
+        "tankLiters": 41
+      }
     },
     {
       "id": 15265,
@@ -10008,7 +12893,14 @@
       ],
       "name": "Mercedes GL63 X166",
       "year": 2016,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2016,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15266,
@@ -10020,7 +12912,14 @@
       ],
       "name": "Mercedes Maybach G650 La",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2018,
+        "fuel": "А-95",
+        "tankLiters": 120
+      }
     },
     {
       "id": 15268,
@@ -10032,7 +12931,14 @@
       ],
       "name": "Mercedes Sprinter TK",
       "year": 2013,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 4,
+        "year": 2013,
+        "fuel": "Дизель",
+        "tankLiters": 150
+      }
     },
     {
       "id": 15269,
@@ -10044,7 +12950,14 @@
       ],
       "name": "Mercedes S63 AMG W223",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 65
+      }
     },
     {
       "id": 15270,
@@ -10056,7 +12969,14 @@
       ],
       "name": "Mercedes S500 W223",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 65
+      }
     },
     {
       "id": 15271,
@@ -10068,7 +12988,14 @@
       ],
       "name": "Nissan 400 Fairlady",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 62
+      }
     },
     {
       "id": 15272,
@@ -10080,7 +13007,14 @@
       ],
       "name": "Saab 9-3",
       "year": 2009,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2009,
+        "fuel": "А-92",
+        "tankLiters": 58
+      }
     },
     {
       "id": 15273,
@@ -10092,7 +13026,14 @@
       ],
       "name": "Subaru Impreza WRX",
       "year": 2005,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2005,
+        "fuel": "А-95",
+        "tankLiters": 55
+      }
     },
     {
       "id": 15274,
@@ -10104,11 +13045,22 @@
       ],
       "name": "Toyota 4Runner",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2019,
+        "fuel": "Дизель",
+        "tankLiters": 87
+      }
     },
     {
       "id": 15275,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15275.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15275.webp",
           "variant": null
@@ -10116,7 +13068,14 @@
       ],
       "name": "Toyota Tundra",
       "year": 2021,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 2,
+        "year": 2021,
+        "fuel": "А-95",
+        "tankLiters": 120
+      }
     },
     {
       "id": 15276,
@@ -10128,11 +13087,22 @@
       ],
       "name": "Volkswagen Touareg",
       "year": 2014,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2014,
+        "fuel": "А-95",
+        "tankLiters": 85
+      }
     },
     {
       "id": 15277,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15277.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15277.webp",
           "variant": null
@@ -10140,11 +13110,22 @@
       ],
       "name": "KAMAZ 5350",
       "year": 2022,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Автобудинки",
+        "seats": 2,
+        "year": 2022,
+        "fuel": "Дизель",
+        "tankLiters": 350
+      }
     },
     {
       "id": 15278,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15278.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15278.webp",
           "variant": null
@@ -10152,7 +13133,14 @@
       ],
       "name": "Mercedes Sprinter",
       "year": 2012,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Автобудинки",
+        "seats": 2,
+        "year": 2012,
+        "fuel": "Дизель",
+        "tankLiters": 110
+      }
     },
     {
       "id": 15279,
@@ -10164,7 +13152,14 @@
       ],
       "name": "Toyota Tundra Camper",
       "year": 2021,
-      "vehicleType": "camper"
+      "vehicleType": "camper",
+      "vehicleSpecs": {
+        "dealerClass": "Автобудинки",
+        "seats": 4,
+        "year": 2021,
+        "fuel": "А-95",
+        "tankLiters": 110
+      }
     },
     {
       "id": 15281,
@@ -10176,7 +13171,13 @@
       ],
       "name": "LADA Инвалидка",
       "year": 1997,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "year": 1997,
+        "fuel": "А-92",
+        "tankLiters": 40
+      }
     },
     {
       "id": 15282,
@@ -10188,7 +13189,13 @@
       ],
       "name": "RollsRoyce Cullinan B",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15283,
@@ -10200,7 +13207,13 @@
       ],
       "name": "RollsRoyce Phantom B",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15284,
@@ -10212,7 +13225,14 @@
       ],
       "name": "Dodge RAM TRX",
       "year": 2022,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15285,
@@ -10224,7 +13244,14 @@
       ],
       "name": "Robinson Helicopter",
       "year": 2020,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "dealerClass": "VIP повітряний",
+        "seats": 2,
+        "year": 2020,
+        "fuel": "Дизель",
+        "tankLiters": 110
+      }
     },
     {
       "id": 15286,
@@ -10236,7 +13263,14 @@
       ],
       "name": "Mercedes GLS 63 AMG",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15287,
@@ -10248,7 +13282,14 @@
       ],
       "name": "RollsRoyce Phantom",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-98",
+        "tankLiters": 110
+      }
     },
     {
       "id": 15288,
@@ -10260,7 +13301,13 @@
       ],
       "name": "Audi Etron GT",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "Електро"
+      }
     },
     {
       "id": 15289,
@@ -10272,7 +13319,14 @@
       ],
       "name": "BMW X5M",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-98",
+        "tankLiters": 83
+      }
     },
     {
       "id": 15290,
@@ -10284,11 +13338,22 @@
       ],
       "name": "Toyota LC 300",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 110
+      }
     },
     {
       "id": 15291,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15291.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15291.webp",
           "variant": null
@@ -10296,11 +13361,22 @@
       ],
       "name": "Robinson Helicopter",
       "year": 2020,
-      "vehicleType": "helicopter"
+      "vehicleType": "helicopter",
+      "vehicleSpecs": {
+        "dealerClass": "VIP повітряний",
+        "seats": 2,
+        "year": 2020,
+        "fuel": "Дизель",
+        "tankLiters": 110
+      }
     },
     {
       "id": 15292,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15292.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15292.webp",
           "variant": null
@@ -10308,11 +13384,22 @@
       ],
       "name": "Regina",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "VIP водний",
+        "seats": 1,
+        "year": 2022,
+        "fuel": "Дизель",
+        "tankLiters": 300
+      }
     },
     {
       "id": 15293,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15293.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15293.webp",
           "variant": null
@@ -10320,11 +13407,21 @@
       ],
       "name": "Ford Mustang",
       "year": 1967,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 1967,
+        "fuel": "А-95",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15294,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15294.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15294-fixed.webp",
           "variant": null
@@ -10332,11 +13429,21 @@
       ],
       "name": "Mercedes Br P900 R.HW",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15295,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15295.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15295.webp",
           "variant": null
@@ -10344,7 +13451,13 @@
       ],
       "name": "Ford HotRod",
       "year": 1969,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 1969,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15296,
@@ -10356,11 +13469,22 @@
       ],
       "name": "Daewoo Matiz",
       "year": 2000,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2000,
+        "fuel": "А-92",
+        "tankLiters": 35
+      }
     },
     {
       "id": 15297,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15297.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15297.webp",
           "variant": null
@@ -10368,7 +13492,13 @@
       ],
       "name": "Mercedes Br P900 R",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15298,
@@ -10380,7 +13510,12 @@
       ],
       "name": "Porshe 959",
       "year": 1991,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "year": 1991,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15299,
@@ -10392,7 +13527,13 @@
       ],
       "name": "Ferrari Monza",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15600,
@@ -10404,7 +13545,13 @@
       ],
       "name": "ZAZ Tavria",
       "year": 1998,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 1998,
+        "fuel": "А-95",
+        "tankLiters": 39
+      }
     },
     {
       "id": 15601,
@@ -10416,7 +13563,14 @@
       ],
       "name": "Ferrari 512 TR",
       "year": 1994,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 1994,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15602,
@@ -10428,7 +13582,14 @@
       ],
       "name": "Mercedes CLS 53",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2019,
+        "fuel": "А-95",
+        "tankLiters": 66
+      }
     },
     {
       "id": 15603,
@@ -10464,7 +13625,14 @@
       ],
       "name": "LADA Granta",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 50
+      }
     },
     {
       "id": 15604,
@@ -10476,7 +13644,13 @@
       ],
       "name": "GAZ Волга КГБ",
       "year": 1968,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 1968,
+        "fuel": "А-92",
+        "tankLiters": 55
+      }
     },
     {
       "id": 15605,
@@ -10488,11 +13662,22 @@
       ],
       "name": "Hummer H2",
       "year": 2007,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2007,
+        "fuel": "А-95",
+        "tankLiters": 121
+      }
     },
     {
       "id": 15606,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15606.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15606.webp",
           "variant": null
@@ -10500,7 +13685,13 @@
       ],
       "name": "Mercedes GLS 63 AMG",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-98",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15607,
@@ -10512,11 +13703,21 @@
       ],
       "name": "LADA Granta",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 50
+      }
     },
     {
       "id": 15608,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15608.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15608.webp",
           "variant": null
@@ -10524,11 +13725,21 @@
       ],
       "name": "BMW X5M",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15609,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15609.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15609.webp",
           "variant": null
@@ -10536,11 +13747,20 @@
       ],
       "name": "Porshe 911 992",
       "year": 2018,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2018,
+        "fuel": "А-98"
+      }
     },
     {
       "id": 15610,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15610.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15610.webp",
           "variant": null
@@ -10548,7 +13768,13 @@
       ],
       "name": "BMW 1000R",
       "year": 2020,
-      "vehicleType": "motorcycle"
+      "vehicleType": "motorcycle",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2020,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15611,
@@ -10560,7 +13786,14 @@
       ],
       "name": "Bugatti Veyron",
       "year": 2015,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2015,
+        "fuel": "А-98",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15612,
@@ -10572,7 +13805,13 @@
       ],
       "name": "GAZ 52",
       "year": 2022,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2022,
+        "fuel": "А-92",
+        "tankLiters": 220
+      }
     },
     {
       "id": 15613,
@@ -10584,11 +13823,22 @@
       ],
       "name": "Koenigsegg Gemera",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2022,
+        "fuel": "А-98",
+        "tankLiters": 75
+      }
     },
     {
       "id": 15614,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15614.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15614.webp",
           "variant": null
@@ -10596,7 +13846,13 @@
       ],
       "name": "Lamborghini Countach",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2022,
+        "fuel": "А-98",
+        "tankLiters": 70
+      }
     },
     {
       "id": 15615,
@@ -10608,11 +13864,22 @@
       ],
       "name": "Snow Snow",
       "year": 2022,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "dealerClass": "Мото/Вело",
+        "seats": 2,
+        "year": 2020,
+        "fuel": "А-95",
+        "tankLiters": 30
+      }
     },
     {
       "id": 15616,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15616.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15616.webp",
           "variant": null
@@ -10620,7 +13887,13 @@
       ],
       "name": "Bentley UltraTank",
       "year": 2022,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2022,
+        "fuel": "А-98",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15617,
@@ -10632,7 +13905,13 @@
       ],
       "name": "LADA 2101 Pickup",
       "year": 2022,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2022,
+        "fuel": "А-92",
+        "tankLiters": 39
+      }
     },
     {
       "id": 15618,
@@ -10644,7 +13923,14 @@
       ],
       "name": "International ProStar LT",
       "year": 2019,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "dealerClass": "Вантажний",
+        "seats": 2,
+        "year": 2019,
+        "fuel": "Дизель",
+        "tankLiters": 946
+      }
     },
     {
       "id": 15619,
@@ -10716,7 +14002,14 @@
       ],
       "name": "KIA K5",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15620,
@@ -10728,7 +14021,13 @@
       ],
       "name": "KIA K5 Police",
       "year": 2022,
-      "vehicleType": "special"
+      "vehicleType": "special",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15621,
@@ -10740,7 +14039,14 @@
       ],
       "name": "GAZ 2401",
       "year": 1987,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 1987,
+        "fuel": "А-92",
+        "tankLiters": 55
+      }
     },
     {
       "id": 15622,
@@ -10752,7 +14058,14 @@
       ],
       "name": "BMW M3 F80 CS",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15623,
@@ -10764,7 +14077,13 @@
       ],
       "name": "Bentley Continental",
       "year": 2017,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2017,
+        "fuel": "А-98",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15624,
@@ -10776,7 +14095,13 @@
       ],
       "name": "Ferrari Enzo",
       "year": 2004,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2004,
+        "fuel": "А-98",
+        "tankLiters": 110
+      }
     },
     {
       "id": 15626,
@@ -10788,7 +14113,14 @@
       ],
       "name": "Lamborghini Sian",
       "year": 2019,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 2,
+        "year": 2019,
+        "fuel": "А-98",
+        "tankLiters": 110
+      }
     },
     {
       "id": 15627,
@@ -10800,7 +14132,13 @@
       ],
       "name": "Mercedes EQG",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "Електро"
+      }
     },
     {
       "id": 15628,
@@ -10812,7 +14150,14 @@
       ],
       "name": "Porshe Cayenne Turbo GT",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15629,
@@ -10824,7 +14169,13 @@
       ],
       "name": "UAZ Пикап",
       "year": 2023,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-92",
+        "tankLiters": 68
+      }
     },
     {
       "id": 15630,
@@ -10836,11 +14187,22 @@
       ],
       "name": "Mercedes V Class",
       "year": 2022,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2022,
+        "fuel": "А-95",
+        "tankLiters": 78
+      }
     },
     {
       "id": 15631,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15631.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15631.webp",
           "variant": null
@@ -10848,11 +14210,21 @@
       ],
       "name": "UAZ 452 Koncept",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2023,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15632,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15632.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15632.webp",
           "variant": null
@@ -10860,7 +14232,13 @@
       ],
       "name": "Toyota LC300 Safari",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-92",
+        "tankLiters": 110
+      }
     },
     {
       "id": 15633,
@@ -10872,7 +14250,13 @@
       ],
       "name": "BMW M4 CSL",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 75
+      }
     },
     {
       "id": 15634,
@@ -10884,11 +14268,21 @@
       ],
       "name": "Mercedes PUCH",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2023,
+        "fuel": "А-95",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15635,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15635.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15635.webp",
           "variant": null
@@ -10896,7 +14290,13 @@
       ],
       "name": "UAZ 452 Пикап Концепт",
       "year": 2023,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2023,
+        "fuel": "А-92",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15636,
@@ -10908,7 +14308,13 @@
       ],
       "name": "BMW M3 G80 CS",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 65
+      }
     },
     {
       "id": 15637,
@@ -10920,7 +14326,14 @@
       ],
       "name": "Audi RS6 C8 Avant",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 73
+      }
     },
     {
       "id": 15638,
@@ -10932,7 +14345,13 @@
       ],
       "name": "ZAZ Project 965",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2023,
+        "fuel": "А-92",
+        "tankLiters": 60
+      }
     },
     {
       "id": 15639,
@@ -10944,7 +14363,11 @@
       ],
       "name": "ZAZ E-Zaz",
       "year": 2077,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "fuel": "Електро"
+      }
     },
     {
       "id": 15640,
@@ -10956,11 +14379,22 @@
       ],
       "name": "Bentley Flyinq Spur",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15641,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15641.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15641.webp",
           "variant": null
@@ -10968,7 +14402,13 @@
       ],
       "name": "PAZ Ami",
       "year": 2023,
-      "vehicleType": "bus"
+      "vehicleType": "bus",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 2,
+        "year": 2023,
+        "fuel": "Електро"
+      }
     },
     {
       "id": 15642,
@@ -10980,7 +14420,13 @@
       ],
       "name": "Lamborghini Urus",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15643,
@@ -10992,7 +14438,13 @@
       ],
       "name": "Mercedes AMG Project One",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 85
+      }
     },
     {
       "id": 15645,
@@ -11004,7 +14456,14 @@
       ],
       "name": "Mercedes CLS 63 AMG",
       "year": 2010,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2010,
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 15646,
@@ -11016,7 +14475,13 @@
       ],
       "name": "Lamborghini Tecnomar",
       "year": 2023,
-      "vehicleType": "yacht"
+      "vehicleType": "yacht",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2023,
+        "fuel": "А-92",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15647,
@@ -11028,7 +14493,12 @@
       ],
       "name": "GMC Hummer EV",
       "year": 2023,
-      "vehicleType": "truck"
+      "vehicleType": "truck",
+      "vehicleSpecs": {
+        "seats": 4,
+        "year": 2023,
+        "fuel": "Електро"
+      }
     },
     {
       "id": 15648,
@@ -11040,11 +14510,22 @@
       ],
       "name": "LADA 2103",
       "year": 1985,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Економ",
+        "seats": 4,
+        "year": 1985,
+        "fuel": "А-92",
+        "tankLiters": 29
+      }
     },
     {
       "id": 15649,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15649.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15649.webp",
           "variant": null
@@ -11052,7 +14533,14 @@
       ],
       "name": "Chevrolet Camper",
       "year": 1985,
-      "vehicleType": "camper"
+      "vehicleType": "camper",
+      "vehicleSpecs": {
+        "dealerClass": "Автобудинки",
+        "seats": 4,
+        "year": 1985,
+        "fuel": "Дизель",
+        "tankLiters": 90
+      }
     },
     {
       "id": 15650,
@@ -11064,11 +14552,21 @@
       ],
       "name": "Lamborghini Diablo",
       "year": 2001,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "seats": 2,
+        "year": 2001,
+        "fuel": "А-98",
+        "tankLiters": 100
+      }
     },
     {
       "id": 15651,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15651.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15651.webp",
           "variant": null,
@@ -11117,7 +14615,14 @@
       ],
       "name": "BMW 330D G20",
       "year": 2021,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Середній",
+        "seats": 4,
+        "year": 2021,
+        "fuel": "Дизель",
+        "tankLiters": 59
+      }
     },
     {
       "id": 15652,
@@ -11129,7 +14634,14 @@
       ],
       "name": "BMW 760i G70",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 74
+      }
     },
     {
       "id": 15653,
@@ -11141,7 +14653,14 @@
       ],
       "name": "BMW M3 G81",
       "year": 2023,
-      "vehicleType": "car"
+      "vehicleType": "car",
+      "vehicleSpecs": {
+        "dealerClass": "Бізнес",
+        "seats": 4,
+        "year": 2023,
+        "fuel": "А-98",
+        "tankLiters": 59
+      }
     },
     {
       "id": 15661,
@@ -11155,21 +14674,31 @@
       "name": "Спортивне купе Bugatti",
       "nameNote": "Марку визначено візуально; точну модель довідник не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "imageFlipX": true,
+      "vehicleSpecs": {
+        "fuel": "А-95",
+        "tankLiters": 62
+      }
     },
     {
       "id": 15688,
       "images": [
+        {
+          "src": "/wiki/cars/cards/15688.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/15688.webp",
           "variant": null
         }
       ],
       "vehicleType": "car",
-      "name": "Гоночний Porsche 911",
-      "nameNote": "Опис за зображенням; точну модифікацію довідник не підтверджує.",
+      "name": "Porsche Gemballa Marsien",
       "year": null,
-      "imageFlipX": true
+      "vehicleSpecs": {
+        "fuel": "А-95",
+        "tankLiters": 62
+      }
     },
     {
       "id": 17404,
@@ -11183,11 +14712,19 @@
       "name": "Спортивне купе Audi",
       "nameNote": "Марку визначено візуально; точну модель довідник не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "imageFlipX": true,
+      "vehicleSpecs": {
+        "fuel": "А-95",
+        "tankLiters": 62
+      }
     },
     {
       "id": 17405,
       "images": [
+        {
+          "src": "/wiki/cars/cards/17405.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/17405.webp",
           "variant": null
@@ -11197,7 +14734,10 @@
       "name": "Позашляховик Mercedes-Benz G-Class",
       "nameNote": "Модель визначено візуально; довідник ресурсу її не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "vehicleSpecs": {
+        "fuel": "А-92",
+        "tankLiters": 62
+      }
     },
     {
       "id": 17426,
@@ -11211,11 +14751,19 @@
       "name": "Porsche 911 GT3",
       "nameNote": "Модель визначено за зображенням; довідник ресурсу її не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "imageFlipX": true,
+      "vehicleSpecs": {
+        "fuel": "А-95",
+        "tankLiters": 62
+      }
     },
     {
       "id": 17433,
       "images": [
+        {
+          "src": "/wiki/cars/cards/17433.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/17433.webp",
           "variant": null
@@ -11225,7 +14773,10 @@
       "name": "BMW M4 GT3",
       "nameNote": "Модель визначено за зображенням; довідник ресурсу її не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "vehicleSpecs": {
+        "fuel": "А-95",
+        "tankLiters": 87
+      }
     },
     {
       "id": 17437,
@@ -11239,7 +14790,11 @@
       "name": "Dodge Viper",
       "nameNote": "Модель визначено за зображенням; довідник ресурсу її не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "imageFlipX": true,
+      "vehicleSpecs": {
+        "fuel": "А-98",
+        "tankLiters": 62
+      }
     },
     {
       "id": 17438,
@@ -11253,11 +14808,19 @@
       "name": "Chevrolet Impala",
       "nameNote": "Назва прочитана на зображенні; довідник ресурсу її не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "imageFlipX": true,
+      "vehicleSpecs": {
+        "fuel": "А-98",
+        "tankLiters": 62
+      }
     },
     {
       "id": 17444,
       "images": [
+        {
+          "src": "/wiki/cars/cards/17444.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/17444.webp",
           "variant": null
@@ -11267,11 +14830,18 @@
       "name": "Спортивний автомобіль Ford GT",
       "nameNote": "Марку й тип визначено візуально; точну модель довідник не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "vehicleSpecs": {
+        "fuel": "А-98",
+        "tankLiters": 62
+      }
     },
     {
       "id": 17445,
       "images": [
+        {
+          "src": "/wiki/cars/cards/17445.webp",
+          "variant": null
+        },
         {
           "src": "/wiki/cars/17445.webp",
           "variant": null
@@ -11281,7 +14851,10 @@
       "name": "Позашляховик Mercedes-Benz G-Class",
       "nameNote": "Модель визначено візуально; довідник ресурсу її не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "vehicleSpecs": {
+        "fuel": "А-98",
+        "tankLiters": 62
+      }
     },
     {
       "id": 17454,
@@ -11295,7 +14868,11 @@
       "name": "Toyota GR Yaris",
       "nameNote": "Модель визначено за зображенням; довідник ресурсу її не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "imageFlipX": true,
+      "vehicleSpecs": {
+        "fuel": "А-95",
+        "tankLiters": 62
+      }
     },
     {
       "id": 17456,
@@ -11308,7 +14885,11 @@
       "vehicleType": "car",
       "name": "Електричний седан Xiaomi SU7",
       "nameNote": "Модель визначено візуально; емблему та назву довідник ресурсу не підтверджує.",
-      "year": null
+      "year": null,
+      "vehicleSpecs": {
+        "fuel": "А-95",
+        "tankLiters": 80
+      }
     },
     {
       "id": 17460,
@@ -11322,7 +14903,11 @@
       "name": "Audi RS6 Avant",
       "nameNote": "Модель визначено за зображенням; довідник ресурсу її не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "imageFlipX": true,
+      "vehicleSpecs": {
+        "fuel": "А-95",
+        "tankLiters": 62
+      }
     },
     {
       "id": 17462,
@@ -11336,7 +14921,11 @@
       "name": "LADA 2109",
       "nameNote": "Назву прочитано на зображенні; довідник ресурсу її не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "imageFlipX": true,
+      "vehicleSpecs": {
+        "fuel": "А-98",
+        "tankLiters": 64
+      }
     },
     {
       "id": 17463,
@@ -11350,7 +14939,11 @@
       "name": "Пікап BMW",
       "nameNote": "Марку й тип визначено візуально; точну модель довідник не підтверджує.",
       "year": null,
-      "imageFlipX": true
+      "imageFlipX": true,
+      "vehicleSpecs": {
+        "fuel": "Дизель",
+        "tankLiters": 93
+      }
     }
   ],
   "accessories": [
