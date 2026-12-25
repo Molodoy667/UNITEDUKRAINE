@@ -49,7 +49,13 @@ test('gateway shutdown runs even if the invocation fails and does not expose sou
 });
 test('build hook skips inactive deployments and pins Linux source hashes without new dependencies',async()=>{
  const result=await prepareMusicFfmpeg({env:{},fetchImpl:()=>{throw Error('must not download');}});assert.equal(result.skipped,true);
- const lock=JSON.parse(await readFile(new URL('../config/music-ffmpeg.json',import.meta.url),'utf8'));assert.match(lock.source,/autobuild-2026-12-11/);assert.match(lock.sha256,/^[a-f0-9]{64}$/);
+ const lock=JSON.parse(await readFile(new URL('../config/music-ffmpeg.json',import.meta.url),'utf8'));
+ const source=new URL(lock.source);
+ assert.equal(source.origin,'https://github.com');
+ assert.match(source.pathname,/^\/FFmpeg-Builds\/FFmpeg-Builds\/releases\/download\/autobuild-\d{4}(?:-\d{2}){4}\/[^/]+-linux64-lgpl-[\d.]+\.tar\.xz$/);
+ assert.equal(source.pathname.split('/').at(-1),lock.archiveName);
+ assert.equal(lock.binaryMember,`${lock.archiveName.replace(/\.tar\.xz$/,'')}/bin/ffmpeg`);
+ assert.match(lock.sha256,/^[a-f0-9]{64}$/);
 });
 test('Hobby routing reuses the existing API slot, preserves site rewrites and caps duration at 300s',async()=>{
  const config=JSON.parse(await readFile(new URL('../vercel.json',import.meta.url),'utf8'));
